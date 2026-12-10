@@ -13,6 +13,6 @@ run() { local name=$1; shift; echo "[$(stamp)] start $name"; "$@" > "logs/$name.
 [ -f results/baseline_fewshot.json ] || run eval_fewshot $PY scripts/evaluate.py --name baseline_fewshot --fewshot 3 --max-len 4096
 [ -d runs/sft/merged ] || run sft $PY scripts/train_sft.py
 [ -f results/sft.json ] || run eval_sft $PY scripts/evaluate.py --name sft --model runs/sft/merged --no-table --max-len 2048
-[ -d runs/grpo/adapter ] || run grpo $PY scripts/train_grpo.py --steps "$GRPO_STEPS"
+[ -d runs/grpo/adapter ] || run grpo $PY scripts/train_grpo.py --steps "$GRPO_STEPS" --out runs/grpo
 [ -f results/grpo.json ] || run eval_grpo $PY scripts/evaluate.py --name grpo --model runs/sft/merged --lora runs/grpo/adapter --no-table --max-len 2048
 echo "[$(stamp)] pipeline finished"

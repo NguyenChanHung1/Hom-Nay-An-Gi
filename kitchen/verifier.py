@@ -7,8 +7,14 @@ claims about calories or cost is trusted.
 Reward ladder (worst -> best), so that a broken answer never beats an honest attempt:
   invalid JSON / schema ........ -3.0   (stop)
   excluded food present ........ -2.0   (stop)
-  hard constraint violated ..... -1.0 - 0.5 * min(1, total excess)   in [-1.5, -1.0]
-  all constraints satisfied .... -(dev_cal + dev_protein) + 0.2 if no food repeats  in [-0.2, 0.2]
+  hard constraint violated ..... -1.0 - 0.5 * min(1, total excess) - repeat penalty   in [-1.95, -1.0]
+  all constraints satisfied .... -(dev_cal + dev_protein) + 0.2 if no food repeats,
+                                 else - repeat penalty                               in [-0.65, 0.2]
+
+repeat penalty = min(0.45, 0.15 * number of repeated foods across the day's meals), applied at
+every stage that has a valid menu. With only the +0.2 diversity bonus (granted once every
+constraint holds) GRPO collapsed onto one cheap template - rice + tofu + bean sprouts in every
+meal for every user - because repeating cost nothing while constraints were still being missed.
 """
 import json
 import re
@@ -20,6 +26,8 @@ R_EXCLUDED = -2.0
 R_HARD = -1.0
 HARD_SHAPING = 0.5
 DIVERSITY_BONUS = 0.2
+REPEAT_PENALTY = 0.15
+REPEAT_PENALTY_CAP = 0.45
 TOLERANCE = 0.10
 MAX_ITEMS_PER_MEAL = 6
 REQUIRED_MEALS = ("breakfast", "lunch", "dinner")
@@ -119,7 +127,9 @@ def verify(request, output):
         totals=tot, dev_calories=round(dev_cal, 4), dev_protein=round(dev_pro, 4),
         within_budget=tot["cost"] <= bud, within_calories=dev_cal <= TOLERANCE,
         within_protein=dev_pro <= TOLERANCE, diverse=len(all_ids) == len(set(all_ids)),
+        repeats=len(all_ids) - len(set(all_ids)),
     )
+    repeat_pen = min(REPEAT_PENALTY_CAP, REPEAT_PENALTY * res["repeats"])
 
     banned, unresolved = db.resolve_exclusions(exclusions)
     res["unresolved_exclusions"] = unresolved
@@ -151,10 +161,10 @@ def verify(request, output):
     if bad_portions:
         res["violations"].append(f"unrealistic portions: {sorted(set(bad_portions))}")
     if res["violations"]:
-        res.update(stage="hard", reward=round(R_HARD - HARD_SHAPING * min(1.0, excess), 4))
+        res.update(stage="hard", reward=round(R_HARD - HARD_SHAPING * min(1.0, excess) - repeat_pen, 4))
         return res
 
-    reward = -(dev_cal + dev_pro) + (DIVERSITY_BONUS if res["diverse"] else 0.0)
+    reward = -(dev_cal + dev_pro) + (DIVERSITY_BONUS if res["diverse"] else -repeat_pen)
     res.update(stage="ok", reward=round(reward, 4))
     return res
 

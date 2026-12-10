@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 from kitchen import prompts  # noqa: E402
 from kitchen.verifier import verify  # noqa: E402
 
-STATS_PATH = ROOT / "runs/grpo/reward_log.jsonl"
+STATS = {"path": ROOT / "runs/grpo/reward_log.jsonl"}
 
 
 def dataset(limit=None):
@@ -36,7 +36,7 @@ def _text(c):
 
 def verifier_reward(prompts, completions, request, **kw):
     scores = []
-    with open(STATS_PATH, "a", encoding="utf-8") as f:
+    with open(STATS["path"], "a", encoding="utf-8") as f:
         for comp, req in zip(completions, request):
             v = verify(json.loads(req), _text(comp))
             scores.append(float(v["reward"]))
@@ -53,11 +53,13 @@ def main():
     ap.add_argument("--steps", type=int, default=300)
     ap.add_argument("--g", type=int, default=8)
     ap.add_argument("--prompts-per-step", type=int, default=2)
-    ap.add_argument("--lr", type=float, default=5e-6)
+    ap.add_argument("--lr", type=float, default=2e-5)
     ap.add_argument("--rank", type=int, default=16)
-    ap.add_argument("--beta", type=float, default=0.02)
+    ap.add_argument("--beta", type=float, default=0.05)
+    ap.add_argument("--temperature", type=float, default=0.8)
     a = ap.parse_args()
-    STATS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    STATS["path"] = Path(a.out) / "reward_log.jsonl"
+    STATS["path"].parent.mkdir(parents=True, exist_ok=True)
 
     tok = AutoTokenizer.from_pretrained(a.model)
     tok.padding_side = "left"
@@ -65,7 +67,7 @@ def main():
     cfg = GRPOConfig(
         output_dir=a.out, max_steps=a.steps, learning_rate=a.lr, lr_scheduler_type="constant_with_warmup",
         warmup_steps=10, per_device_train_batch_size=a.g, gradient_accumulation_steps=a.prompts_per_step,
-        num_generations=a.g, max_completion_length=320, temperature=1.0, top_p=1.0, beta=a.beta,
+        num_generations=a.g, max_completion_length=320, temperature=a.temperature, top_p=1.0, beta=a.beta,
         loss_type="dapo", scale_rewards="group", mask_truncated_completions=True, bf16=True,
         gradient_checkpointing=True, logging_steps=1, save_steps=25, save_total_limit=6, report_to="none",
         log_completions=False, remove_unused_columns=False, seed=0, max_grad_norm=1.0,

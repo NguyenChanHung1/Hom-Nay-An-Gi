@@ -8,7 +8,7 @@
  "all_constraints_ok": 0.005,
  "all_constraints_ok_feasible": 0.0056,
  "diverse": 0.975,
- "mean_reward": -1.4476,
+ "mean_reward": -1.4483,
  "stages": {
   "ok": 1,
   "hard": 182,

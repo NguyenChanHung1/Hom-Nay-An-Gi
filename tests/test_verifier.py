@@ -111,3 +111,20 @@ def test_build_plan_totals_match_verifier():
 @pytest.mark.parametrize("term", ["dị ứng tôm", "Không ăn được tôm", "kiêng tôm.", "tránh  tôm"])
 def test_exclusion_phrasing(term):
     assert "tom" in db.resolve_exclusions([term])[0]
+
+
+def test_repeats_are_penalised_even_when_constraints_fail():
+    m = json.loads(json.dumps(GOOD))
+    m["snack"] = [{"id": "uc_ga", "g": 60}]
+    m["breakfast"].append({"id": "sup_lo", "g": 80})
+    clean = verify({**REQ, "max_budget": 60000}, json.dumps(GOOD))
+    rep = verify({**REQ, "max_budget": 60000}, json.dumps(m))
+    assert rep["stage"] == "hard" and rep["repeats"] == 2
+    assert rep["reward"] < clean["reward"] - 0.25 and rep["reward"] > -2.0
+
+
+def test_repeat_penalty_is_capped_and_keeps_ladder_order():
+    m = json.loads(json.dumps(GOOD))
+    m["snack"] = [{"id": i["id"], "g": i["g"]} for i in GOOD["lunch"]]
+    v = verify({**REQ, "max_budget": 20000, "target_calories": 5000}, json.dumps(m))
+    assert v["stage"] == "hard" and -2.0 < v["reward"] <= -1.0 - 0.5 - 0.45 + 1e-9

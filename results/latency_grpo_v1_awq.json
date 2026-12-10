@@ -1,0 +1,11 @@
+{
+ "n": 60,
+ "p50_s": 1.363,
+ "p95_s": 1.385,
+ "max_s": 1.389,
+ "under_2s": 1.0,
+ "mean_tokens": 140.7,
+ "tokens_per_s": 103.5,
+ "all_constraints_ok": 0.3,
+ "within_budget": 1.0
+}

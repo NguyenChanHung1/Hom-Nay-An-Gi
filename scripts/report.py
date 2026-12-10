@@ -3,26 +3,44 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ["baseline_zeroshot", "baseline_fewshot", "sft", "grpo", "final_awq", "baseline_solver"]
+ORDER = ["baseline_zeroshot", "baseline_fewshot", "sft", "grpo_v1", "grpo", "final_awq", "baseline_solver"]
 LABEL = {"baseline_zeroshot": "Mô hình gốc, zero-shot", "baseline_fewshot": "Mô hình gốc, few-shot (3 ví dụ)",
-         "sft": "SFT (QLoRA)", "grpo": "SFT + GRPO", "final_awq": "SFT + GRPO, AWQ 4-bit",
+         "sft": "SFT (QLoRA)", "grpo_v1": "SFT + GRPO v1 (trước khi sửa reward)", "grpo": "SFT + GRPO v2", "final_awq": "SFT + GRPO, AWQ 4-bit",
          "baseline_solver": "Bộ giải MILP (trần)"}
 COLS = [("valid_json", "JSON hợp lệ"), ("within_budget", "Trong ngân sách"), ("within_calories", "Calo ±10%"),
         ("within_protein", "Protein ±10%"), ("no_exclusion_hit", "Không món loại trừ"),
         ("all_constraints_ok_feasible", "Đạt mọi ràng buộc (ca khả thi)"), ("all_constraints_ok", "Đạt mọi ràng buộc (tất cả)"),
-        ("diverse", "Không lặp món"), ("mean_reward", "Reward TB"), ("latency_p50_s", "Độ trễ p50 (s)")]
+        ("diverse", "Không lặp món"), ("distinct_foods", "Số món khác nhau dùng"), ("mean_reward", "Reward TB"),
+        ("latency_p50_s", "Độ trễ p50 (s)")]
 
 rows = []
 for name in ORDER:
     p = ROOT / "results" / f"{name}.json"
     if p.exists():
-        rows.append((name, json.loads(p.read_text())))
+        r = json.loads(p.read_text())
+        dump = ROOT / "results" / f"{name}.jsonl"
+        if dump.exists():
+            used = set()
+            for line in open(dump, encoding="utf-8"):
+                c = json.loads(line)
+                if c["v"]["valid_json"]:
+                    used |= {i["id"] for meal in json.loads(c["output"].strip().strip("`").removeprefix("json")).values()
+                             for i in meal}
+            r["distinct_foods"] = len(used)
+        rows.append((name, r))
 lines = ["| Hệ thống | " + " | ".join(c[1] for c in COLS) + " |", "|---" * (len(COLS) + 1) + "|"]
 for name, r in rows:
     cells = []
     for k, _ in COLS:
         v = r.get(k)
-        cells.append("–" if v is None else (f"{v:.1%}" if k not in ("mean_reward", "latency_p50_s") else f"{v:.2f}"))
+        if v is None:
+            cells.append("–")
+        elif k == "distinct_foods":
+            cells.append(f"{v}/92")
+        elif k in ("mean_reward", "latency_p50_s"):
+            cells.append(f"{v:.2f}")
+        else:
+            cells.append(f"{v:.1%}")
     lines.append(f"| {LABEL[name]} | " + " | ".join(cells) + " |")
 lat = ROOT / "results/latency.json"
 if lat.exists():
