@@ -22,8 +22,10 @@ SYSTEM = (
 )
 
 
-def system_prompt():
-    return SYSTEM + food_table()
+def system_prompt(with_table=True):
+    """with_table=False is the short prompt used by the fine-tuned model, which has learned the
+    food ids and their values in SFT; the base model needs the table to know the ids at all."""
+    return SYSTEM + food_table() if with_table else SYSTEM.rsplit("\n\n", 1)[0]
 
 
 def user_prompt(request):
@@ -31,8 +33,8 @@ def user_prompt(request):
     return json.dumps(keep, ensure_ascii=False, separators=(",", ":"))
 
 
-def messages(request, answer=None):
-    m = [{"role": "system", "content": system_prompt()}, {"role": "user", "content": user_prompt(request)}]
+def messages(request, answer=None, with_table=True):
+    m = [{"role": "system", "content": system_prompt(with_table)}, {"role": "user", "content": user_prompt(request)}]
     if answer is not None:
         m.append({"role": "assistant", "content": answer})
     return m

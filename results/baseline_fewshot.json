@@ -1,0 +1,29 @@
+{
+ "n": 200,
+ "valid_json": 0.625,
+ "within_budget": 0.535,
+ "within_calories": 0.115,
+ "within_protein": 0.125,
+ "no_exclusion_hit": 0.52,
+ "all_constraints_ok": 0.0,
+ "all_constraints_ok_feasible": 0.0,
+ "diverse": 0.165,
+ "mean_reward": -2.0732,
+ "stages": {
+  "ok": 0,
+  "hard": 104,
+  "safety": 21,
+  "schema": 75
+ },
+ "latency_p50_s": 4.311,
+ "latency_p95_s": 4.885,
+ "name": "baseline_fewshot",
+ "engine": "vllm",
+ "model": "unsloth/Qwen2.5-Coder-3B-Instruct",
+ "lora": null,
+ "fewshot": 3,
+ "table": true,
+ "split": "test",
+ "batch_seconds": 15.3,
+ "mean_output_tokens": 166.2
+}

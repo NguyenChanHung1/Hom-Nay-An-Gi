@@ -38,7 +38,7 @@ class PlanRequest(BaseModel):
 
 
 def call_model(request, n=1, temperature=0.0, timeout=8):
-    body = {"model": MODEL_NAME, "messages": prompts.messages(request), "max_tokens": 400,
+    body = {"model": MODEL_NAME, "messages": prompts.messages(request, with_table=False), "max_tokens": 400,
             "temperature": temperature, "n": n}
     req = urllib.request.Request(MODEL_URL, json.dumps(body).encode(), {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:

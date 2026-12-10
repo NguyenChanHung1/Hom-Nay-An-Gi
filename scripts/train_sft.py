@@ -23,7 +23,7 @@ def rows(split):
     out = []
     for line in open(ROOT / f"data/processed/{split}.jsonl", encoding="utf-8"):
         r = json.loads(line)
-        m = prompts.messages(r["request"], r["answer"])
+        m = prompts.messages(r["request"], r["answer"], with_table=False)
         out.append({"prompt": m[:2], "completion": m[2:]})
     return Dataset.from_list(out)
 
@@ -48,8 +48,8 @@ def main():
     cfg = SFTConfig(
         output_dir=a.out, num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr,
         per_device_train_batch_size=a.bs, gradient_accumulation_steps=a.accum, per_device_eval_batch_size=a.bs,
-        lr_scheduler_type="cosine", warmup_ratio=0.03, weight_decay=0.0, bf16=True,
-        gradient_checkpointing=True, max_length=2560, completion_only_loss=True,
+        lr_scheduler_type="cosine", warmup_steps=10, weight_decay=0.0, bf16=True,
+        gradient_checkpointing=True, max_length=1024, completion_only_loss=True,
         logging_steps=5, eval_strategy="steps", eval_steps=50, save_strategy="steps", save_steps=50,
         save_total_limit=3, report_to="none", seed=0, dataloader_num_workers=2,
     )

@@ -42,7 +42,8 @@ def run_vllm(cases, a):
     sp = SamplingParams(temperature=0.0, max_tokens=a.max_tokens)
     lora = LoRARequest("adapter", 1, a.lora) if a.lora else None
     shots = load(ROOT / "data/processed/val.jsonl")[:a.fewshot] if a.fewshot else []
-    convs = [fewshot_messages(c["request"], shots) if shots else prompts.messages(c["request"]) for c in cases]
+    convs = [fewshot_messages(c["request"], shots) if shots else prompts.messages(c["request"], with_table=not a.no_table)
+             for c in cases]
     # batch throughput run
     t0 = time.perf_counter()
     outs = llm.chat(convs, sp, lora_request=lora, use_tqdm=True)
@@ -106,6 +107,7 @@ def main():
     ap.add_argument("--model", default="unsloth/Qwen2.5-Coder-3B-Instruct")
     ap.add_argument("--lora")
     ap.add_argument("--fewshot", type=int, default=0)
+    ap.add_argument("--no-table", action="store_true", help="short prompt (fine-tuned models)")
     ap.add_argument("--split", default="test")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--max-len", type=int, default=6144)
@@ -126,7 +128,7 @@ def main():
         rows.append({"id": c["id"], "tag": c.get("tag", "ok"), "persona": c.get("persona"),
                      "request": c["request"], "output": t, "tokens": k, "v": v})
     summary = summarize(rows, lat)
-    summary.update(name=a.name, engine=a.engine, model=a.model, lora=a.lora, fewshot=a.fewshot,
+    summary.update(name=a.name, engine=a.engine, model=a.model, lora=a.lora, fewshot=a.fewshot, table=not a.no_table,
                    split=a.split, batch_seconds=round(total, 1),
                    mean_output_tokens=round(statistics.mean(ntok), 1) if any(ntok) else None)
     out = ROOT / "results"

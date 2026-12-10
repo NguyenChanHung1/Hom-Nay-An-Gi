@@ -26,7 +26,7 @@ def dataset(limit=None):
     out = []
     for line in open(ROOT / "data/processed/grpo.jsonl", encoding="utf-8"):
         r = json.loads(line)
-        out.append({"prompt": prompts.messages(r["request"]), "request": json.dumps(r["request"], ensure_ascii=False)})
+        out.append({"prompt": prompts.messages(r["request"], with_table=False), "request": json.dumps(r["request"], ensure_ascii=False)})
     return Dataset.from_list(out[:limit])
 
 
@@ -41,7 +41,8 @@ def verifier_reward(prompts, completions, request, **kw):
             v = verify(json.loads(req), _text(comp))
             scores.append(float(v["reward"]))
             f.write(json.dumps({"stage": v["stage"], "reward": v["reward"], "budget": v.get("within_budget"),
-                                "cal": v.get("within_calories"), "pro": v.get("within_protein")}) + "\n")
+                                "cal": v.get("within_calories"), "pro": v.get("within_protein"), "why": v["violations"][:1],
+                                "head": _text(comp)[:80]}, ensure_ascii=False) + "\n")
     return scores
 
 

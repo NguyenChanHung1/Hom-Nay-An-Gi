@@ -1,0 +1,29 @@
+{
+ "n": 200,
+ "valid_json": 1.0,
+ "within_budget": 0.975,
+ "within_calories": 0.415,
+ "within_protein": 0.29,
+ "no_exclusion_hit": 0.895,
+ "all_constraints_ok": 0.145,
+ "all_constraints_ok_feasible": 0.1556,
+ "diverse": 0.69,
+ "mean_reward": -1.0448,
+ "stages": {
+  "ok": 29,
+  "hard": 150,
+  "safety": 21,
+  "schema": 0
+ },
+ "latency_p50_s": 4.226,
+ "latency_p95_s": 4.352,
+ "name": "sft",
+ "engine": "vllm",
+ "model": "runs/sft/merged",
+ "lora": null,
+ "fewshot": 0,
+ "table": false,
+ "split": "test",
+ "batch_seconds": 9.8,
+ "mean_output_tokens": 165.2
+}
