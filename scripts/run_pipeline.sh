@@ -8,7 +8,7 @@ PY=.venv/bin/python
 source scripts/env.sh
 GRPO_STEPS=${GRPO_STEPS:-300}
 stamp() { date '+%F %T'; }
-run() { local name=$1; shift; echo "[$(stamp)] start $name"; "$@" > "logs/$name.log" 2>&1; echo "[$(stamp)] done  $name"; }
+run() { local name=$1; shift; echo "[$(stamp)] start $name"; "$@" >> "logs/$name.log" 2>&1; echo "[$(stamp)] done  $name"; }
 
 [ -f results/baseline_fewshot.json ] || run eval_fewshot $PY scripts/evaluate.py --name baseline_fewshot --fewshot 3 --max-len 4096
 [ -d runs/sft/merged ] || run sft $PY scripts/train_sft.py

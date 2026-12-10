@@ -76,7 +76,11 @@ def main():
                       target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"])
     trainer = GRPOTrainer(model=model, reward_funcs=verifier_reward, args=cfg, train_dataset=dataset(),
                           processing_class=tok, peft_config=lora)
-    trainer.train()
+    # resume from the newest checkpoint in --out if there is one (adapter, optimizer, scheduler, RNG)
+    ckpts = sorted(Path(a.out).glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[1]))
+    if ckpts:
+        print("resuming from", ckpts[-1])
+    trainer.train(resume_from_checkpoint=str(ckpts[-1]) if ckpts else None)
     trainer.save_model(str(Path(a.out) / "adapter"))
     tok.save_pretrained(str(Path(a.out) / "adapter"))
     print("saved", Path(a.out) / "adapter")
