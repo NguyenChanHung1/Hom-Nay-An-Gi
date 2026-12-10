@@ -1,0 +1,2551 @@
+{
+ "source": "USDA FoodData Central SR Legacy 2018-04 (per 100 g); prices: curated VND/100 g, Vietnam 2026",
+ "units": {
+  "nutrients": "per 100 g",
+  "price": "VND per 100 g"
+ },
+ "foods": [
+  {
+   "id": "com_trang",
+   "name_vi": "Cơm trắng",
+   "usda_fdc_id": 168878,
+   "usda_description": "Rice, white, long-grain, regular, enriched, cooked",
+   "kcal": 130.0,
+   "protein": 2.69,
+   "fat": 0.28,
+   "carb": 28.17,
+   "price": 800,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 100,
+   "max_g": 400,
+   "tags": [
+    "rice",
+    "grain"
+   ]
+  },
+  {
+   "id": "com_gao_lut",
+   "name_vi": "Cơm gạo lứt",
+   "usda_fdc_id": 169704,
+   "usda_description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+   "kcal": 123.0,
+   "protein": 2.74,
+   "fat": 0.97,
+   "carb": 25.58,
+   "price": 1500,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 100,
+   "max_g": 400,
+   "tags": [
+    "rice",
+    "grain"
+   ]
+  },
+  {
+   "id": "xoi",
+   "name_vi": "Xôi nếp",
+   "usda_fdc_id": 169711,
+   "usda_description": "Rice, white, glutinous, unenriched, cooked",
+   "kcal": 97.0,
+   "protein": 2.02,
+   "fat": 0.19,
+   "carb": 21.09,
+   "price": 1500,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "rice",
+    "grain",
+    "sticky_rice"
+   ]
+  },
+  {
+   "id": "bun_pho",
+   "name_vi": "Bún/phở (sợi đã trụng)",
+   "usda_fdc_id": 168914,
+   "usda_description": "Rice noodles, cooked",
+   "kcal": 108.0,
+   "protein": 1.79,
+   "fat": 0.2,
+   "carb": 24.01,
+   "price": 1500,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 100,
+   "max_g": 400,
+   "tags": [
+    "rice",
+    "grain",
+    "noodle"
+   ]
+  },
+  {
+   "id": "mi_trung",
+   "name_vi": "Mì trứng (đã luộc)",
+   "usda_fdc_id": 169732,
+   "usda_description": "Noodles, egg, enriched, cooked",
+   "kcal": 138.0,
+   "protein": 4.54,
+   "fat": 2.07,
+   "carb": 25.16,
+   "price": 3000,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 100,
+   "max_g": 350,
+   "tags": [
+    "wheat",
+    "gluten",
+    "egg",
+    "noodle",
+    "grain"
+   ]
+  },
+  {
+   "id": "nui_pasta",
+   "name_vi": "Nui/mì Ý (đã luộc)",
+   "usda_fdc_id": 169737,
+   "usda_description": "Pasta, cooked, enriched, without added salt",
+   "kcal": 158.0,
+   "protein": 5.8,
+   "fat": 0.93,
+   "carb": 30.86,
+   "price": 2500,
+   "category": "carb",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 100,
+   "max_g": 350,
+   "tags": [
+    "wheat",
+    "gluten",
+    "noodle",
+    "grain"
+   ]
+  },
+  {
+   "id": "yen_mach",
+   "name_vi": "Yến mạch",
+   "usda_fdc_id": 173904,
+   "usda_description": "Cereals, oats, regular and quick, not fortified, dry",
+   "kcal": 379.0,
+   "protein": 13.15,
+   "fat": 6.52,
+   "carb": 67.7,
+   "price": 6000,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 30,
+   "max_g": 100,
+   "tags": [
+    "oat",
+    "grain",
+    "gluten"
+   ]
+  },
+  {
+   "id": "banh_mi",
+   "name_vi": "Bánh mì trắng",
+   "usda_fdc_id": 174924,
+   "usda_description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+   "kcal": 266.0,
+   "protein": 8.85,
+   "fat": 3.33,
+   "carb": 49.42,
+   "price": 5000,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 40,
+   "max_g": 160,
+   "tags": [
+    "wheat",
+    "gluten",
+    "bread",
+    "grain"
+   ]
+  },
+  {
+   "id": "banh_mi_nguyen_cam",
+   "name_vi": "Bánh mì nguyên cám",
+   "usda_fdc_id": 172688,
+   "usda_description": "Bread, whole-wheat, commercially prepared",
+   "kcal": 252.0,
+   "protein": 12.45,
+   "fat": 3.5,
+   "carb": 42.71,
+   "price": 8000,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 40,
+   "max_g": 160,
+   "tags": [
+    "wheat",
+    "gluten",
+    "bread",
+    "grain"
+   ]
+  },
+  {
+   "id": "khoai_lang",
+   "name_vi": "Khoai lang luộc",
+   "usda_fdc_id": 168484,
+   "usda_description": "Sweet potato, cooked, boiled, without skin",
+   "kcal": 76.0,
+   "protein": 1.37,
+   "fat": 0.14,
+   "carb": 17.72,
+   "price": 2500,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 350,
+   "tags": [
+    "sweet_potato",
+    "tuber"
+   ]
+  },
+  {
+   "id": "khoai_tay",
+   "name_vi": "Khoai tây luộc",
+   "usda_fdc_id": 170440,
+   "usda_description": "Potatoes, boiled, cooked without skin, flesh, without salt",
+   "kcal": 86.0,
+   "protein": 1.71,
+   "fat": 0.1,
+   "carb": 20.01,
+   "price": 2500,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 100,
+   "max_g": 350,
+   "tags": [
+    "potato",
+    "tuber"
+   ]
+  },
+  {
+   "id": "khoai_mon",
+   "name_vi": "Khoai môn luộc",
+   "usda_fdc_id": 168486,
+   "usda_description": "Taro, cooked, without salt",
+   "kcal": 142.0,
+   "protein": 0.52,
+   "fat": 0.11,
+   "carb": 34.6,
+   "price": 3500,
+   "category": "carb",
+   "slots": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "taro",
+    "tuber"
+   ]
+  },
+  {
+   "id": "bap_ngo",
+   "name_vi": "Bắp ngô luộc",
+   "usda_fdc_id": 169999,
+   "usda_description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+   "kcal": 96.0,
+   "protein": 3.41,
+   "fat": 1.5,
+   "carb": 20.98,
+   "price": 3000,
+   "category": "carb",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "corn",
+    "grain"
+   ]
+  },
+  {
+   "id": "uc_ga",
+   "name_vi": "Ức gà (áp chảo/luộc)",
+   "usda_fdc_id": 171477,
+   "usda_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+   "kcal": 165.0,
+   "protein": 31.02,
+   "fat": 3.57,
+   "carb": 0.0,
+   "price": 12000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "chicken",
+    "poultry",
+    "meat"
+   ]
+  },
+  {
+   "id": "dui_ga",
+   "name_vi": "Đùi gà bỏ da",
+   "usda_fdc_id": 172388,
+   "usda_description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+   "kcal": 179.0,
+   "protein": 24.76,
+   "fat": 8.15,
+   "carb": 0.0,
+   "price": 10500,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "chicken",
+    "poultry",
+    "meat"
+   ]
+  },
+  {
+   "id": "thit_vit",
+   "name_vi": "Thịt vịt bỏ da",
+   "usda_fdc_id": 172411,
+   "usda_description": "Duck, domesticated, meat only, cooked, roasted",
+   "kcal": 201.0,
+   "protein": 23.48,
+   "fat": 11.2,
+   "carb": 0.0,
+   "price": 13000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 250,
+   "tags": [
+    "duck",
+    "poultry",
+    "meat"
+   ]
+  },
+  {
+   "id": "than_lon",
+   "name_vi": "Thịt thăn lợn",
+   "usda_fdc_id": 168233,
+   "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted",
+   "kcal": 209.0,
+   "protein": 28.62,
+   "fat": 9.63,
+   "carb": 0.0,
+   "price": 17000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 280,
+   "tags": [
+    "pork",
+    "meat",
+    "red_meat"
+   ]
+  },
+  {
+   "id": "nac_vai_lon",
+   "name_vi": "Thịt nạc vai lợn",
+   "usda_fdc_id": 167846,
+   "usda_description": "Pork, fresh, shoulder, whole, separable lean only, cooked, roasted",
+   "kcal": 230.0,
+   "protein": 25.33,
+   "fat": 13.54,
+   "carb": 0.0,
+   "price": 16000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 280,
+   "tags": [
+    "pork",
+    "meat",
+    "red_meat"
+   ]
+  },
+  {
+   "id": "thit_lon_xay",
+   "name_vi": "Thịt lợn xay",
+   "usda_fdc_id": 167903,
+   "usda_description": "Pork, fresh, ground, cooked",
+   "kcal": 297.0,
+   "protein": 25.69,
+   "fat": 20.77,
+   "carb": 0.0,
+   "price": 16000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "pork",
+    "meat",
+    "red_meat"
+   ]
+  },
+  {
+   "id": "suon_lon",
+   "name_vi": "Sườn lợn rim",
+   "usda_fdc_id": 167854,
+   "usda_description": "Pork, fresh, spareribs, separable lean and fat, cooked, braised",
+   "kcal": 397.0,
+   "protein": 29.06,
+   "fat": 30.3,
+   "carb": 0.0,
+   "price": 20000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 250,
+   "tags": [
+    "pork",
+    "meat",
+    "red_meat"
+   ]
+  },
+  {
+   "id": "thit_bo_xay",
+   "name_vi": "Thịt bò xay (90% nạc)",
+   "usda_fdc_id": 171794,
+   "usda_description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned",
+   "kcal": 230.0,
+   "protein": 28.45,
+   "fat": 12.04,
+   "carb": 0.0,
+   "price": 29000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "beef",
+    "meat",
+    "red_meat"
+   ]
+  },
+  {
+   "id": "thit_bo_than",
+   "name_vi": "Thịt bò thăn/đùi nạc",
+   "usda_fdc_id": 170236,
+   "usda_description": "Beef, round, top round, separable lean only, trimmed to 0\" fat, select, cooked, braised",
+   "kcal": 190.0,
+   "protein": 36.12,
+   "fat": 4.0,
+   "carb": 0.0,
+   "price": 36000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "beef",
+    "meat",
+    "red_meat"
+   ]
+  },
+  {
+   "id": "gio_lua",
+   "name_vi": "Giò lụa/thịt nguội",
+   "usda_fdc_id": 173864,
+   "usda_description": "Ham, sliced, regular (approximately 11% fat)",
+   "kcal": 164.0,
+   "protein": 16.6,
+   "fat": 8.8,
+   "carb": 3.63,
+   "price": 20000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 30,
+   "max_g": 150,
+   "tags": [
+    "pork",
+    "meat",
+    "red_meat",
+    "processed_meat"
+   ]
+  },
+  {
+   "id": "trung_luoc",
+   "name_vi": "Trứng luộc",
+   "usda_fdc_id": 173424,
+   "usda_description": "Egg, whole, cooked, hard-boiled",
+   "kcal": 155.0,
+   "protein": 12.58,
+   "fat": 10.61,
+   "carb": 1.12,
+   "price": 6400,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 50,
+   "max_g": 200,
+   "tags": [
+    "egg"
+   ]
+  },
+  {
+   "id": "trung_chien",
+   "name_vi": "Trứng chiên/ốp la",
+   "usda_fdc_id": 173423,
+   "usda_description": "Egg, whole, cooked, fried",
+   "kcal": 196.0,
+   "protein": 13.61,
+   "fat": 14.84,
+   "carb": 0.83,
+   "price": 7000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 200,
+   "tags": [
+    "egg"
+   ]
+  },
+  {
+   "id": "ca_ro_phi",
+   "name_vi": "Cá rô phi/diêu hồng",
+   "usda_fdc_id": 175177,
+   "usda_description": "Fish, tilapia, cooked, dry heat",
+   "kcal": 128.0,
+   "protein": 26.15,
+   "fat": 2.65,
+   "carb": 0.0,
+   "price": 14000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "fish",
+    "seafood"
+   ]
+  },
+  {
+   "id": "ca_hoi",
+   "name_vi": "Cá hồi",
+   "usda_fdc_id": 175168,
+   "usda_description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+   "kcal": 206.0,
+   "protein": 22.1,
+   "fat": 12.35,
+   "carb": 0.0,
+   "price": 52000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 220,
+   "tags": [
+    "fish",
+    "seafood",
+    "salmon"
+   ]
+  },
+  {
+   "id": "ca_thu",
+   "name_vi": "Cá thu",
+   "usda_fdc_id": 175120,
+   "usda_description": "Fish, mackerel, Atlantic, cooked, dry heat",
+   "kcal": 262.0,
+   "protein": 23.85,
+   "fat": 17.81,
+   "carb": 0.0,
+   "price": 16000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 250,
+   "tags": [
+    "fish",
+    "seafood",
+    "mackerel"
+   ]
+  },
+  {
+   "id": "ca_basa",
+   "name_vi": "Cá basa/cá tra",
+   "usda_fdc_id": 175166,
+   "usda_description": "Fish, catfish, channel, farmed, cooked, dry heat",
+   "kcal": 144.0,
+   "protein": 18.44,
+   "fat": 7.19,
+   "carb": 0.0,
+   "price": 11000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "fish",
+    "seafood",
+    "catfish"
+   ]
+  },
+  {
+   "id": "ca_ngu_hop",
+   "name_vi": "Cá ngừ hộp (ngâm nước)",
+   "usda_fdc_id": 171986,
+   "usda_description": "Fish, tuna, light, canned in water, without salt, drained solids",
+   "kcal": 116.0,
+   "protein": 25.51,
+   "fat": 0.82,
+   "carb": 0.0,
+   "price": 25000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 40,
+   "max_g": 200,
+   "tags": [
+    "fish",
+    "seafood",
+    "tuna",
+    "canned"
+   ]
+  },
+  {
+   "id": "ca_moi_hop",
+   "name_vi": "Cá mòi hộp",
+   "usda_fdc_id": 175139,
+   "usda_description": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+   "kcal": 208.0,
+   "protein": 24.62,
+   "fat": 11.45,
+   "carb": 0.0,
+   "price": 18000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 40,
+   "max_g": 180,
+   "tags": [
+    "fish",
+    "seafood",
+    "sardine",
+    "canned"
+   ]
+  },
+  {
+   "id": "tom",
+   "name_vi": "Tôm luộc/hấp",
+   "usda_fdc_id": 175180,
+   "usda_description": "Crustaceans, shrimp, cooked",
+   "kcal": 99.0,
+   "protein": 23.98,
+   "fat": 0.28,
+   "carb": 0.2,
+   "price": 33000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "shrimp",
+    "shellfish",
+    "crustacean",
+    "seafood"
+   ]
+  },
+  {
+   "id": "muc",
+   "name_vi": "Mực",
+   "usda_fdc_id": 174223,
+   "usda_description": "Mollusks, squid, mixed species, raw",
+   "kcal": 92.0,
+   "protein": 15.58,
+   "fat": 1.38,
+   "carb": 3.08,
+   "price": 30000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 250,
+   "tags": [
+    "squid",
+    "shellfish",
+    "mollusk",
+    "seafood"
+   ]
+  },
+  {
+   "id": "cua",
+   "name_vi": "Thịt cua",
+   "usda_fdc_id": 174205,
+   "usda_description": "Crustaceans, crab, blue, cooked, moist heat",
+   "kcal": 83.0,
+   "protein": 17.88,
+   "fat": 0.74,
+   "carb": 0.0,
+   "price": 60000,
+   "category": "protein",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 200,
+   "tags": [
+    "crab",
+    "shellfish",
+    "crustacean",
+    "seafood"
+   ]
+  },
+  {
+   "id": "dau_phu",
+   "name_vi": "Đậu phụ",
+   "usda_fdc_id": 172475,
+   "usda_description": "Tofu, raw, firm, prepared with calcium sulfate",
+   "kcal": 144.0,
+   "protein": 17.27,
+   "fat": 8.72,
+   "carb": 2.78,
+   "price": 2500,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 350,
+   "tags": [
+    "tofu",
+    "soy",
+    "legume"
+   ]
+  },
+  {
+   "id": "dau_phu_non",
+   "name_vi": "Đậu phụ non",
+   "usda_fdc_id": 172449,
+   "usda_description": "Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",
+   "kcal": 61.0,
+   "protein": 7.17,
+   "fat": 3.69,
+   "carb": 1.18,
+   "price": 3000,
+   "category": "protein",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 80,
+   "max_g": 350,
+   "tags": [
+    "tofu",
+    "soy",
+    "legume"
+   ]
+  },
+  {
+   "id": "dau_xanh",
+   "name_vi": "Đậu xanh nấu",
+   "usda_fdc_id": 174257,
+   "usda_description": "Mung beans, mature seeds, cooked, boiled, without salt",
+   "kcal": 105.0,
+   "protein": 7.02,
+   "fat": 0.38,
+   "carb": 19.15,
+   "price": 2000,
+   "category": "legume",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "mung_bean",
+    "legume"
+   ]
+  },
+  {
+   "id": "dau_den",
+   "name_vi": "Đậu đen nấu",
+   "usda_fdc_id": 173735,
+   "usda_description": "Beans, black, mature seeds, cooked, boiled, without salt",
+   "kcal": 132.0,
+   "protein": 8.86,
+   "fat": 0.54,
+   "carb": 23.71,
+   "price": 2000,
+   "category": "legume",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "black_bean",
+    "legume"
+   ]
+  },
+  {
+   "id": "dau_lang",
+   "name_vi": "Đậu lăng nấu",
+   "usda_fdc_id": 172421,
+   "usda_description": "Lentils, mature seeds, cooked, boiled, without salt",
+   "kcal": 116.0,
+   "protein": 9.02,
+   "fat": 0.38,
+   "carb": 20.13,
+   "price": 4000,
+   "category": "legume",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "lentil",
+    "legume"
+   ]
+  },
+  {
+   "id": "dau_nanh",
+   "name_vi": "Đậu nành luộc",
+   "usda_fdc_id": 174271,
+   "usda_description": "Soybeans, mature cooked, boiled, without salt",
+   "kcal": 172.0,
+   "protein": 18.21,
+   "fat": 8.97,
+   "carb": 8.36,
+   "price": 1500,
+   "category": "legume",
+   "slots": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "soy",
+    "legume"
+   ]
+  },
+  {
+   "id": "dau_ga",
+   "name_vi": "Đậu gà nấu",
+   "usda_fdc_id": 173757,
+   "usda_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+   "kcal": 164.0,
+   "protein": 8.86,
+   "fat": 2.59,
+   "carb": 27.42,
+   "price": 4000,
+   "category": "legume",
+   "slots": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 60,
+   "max_g": 300,
+   "tags": [
+    "chickpea",
+    "legume"
+   ]
+  },
+  {
+   "id": "sua_tuoi",
+   "name_vi": "Sữa tươi nguyên kem",
+   "usda_fdc_id": 171265,
+   "usda_description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+   "kcal": 61.0,
+   "protein": 3.15,
+   "fat": 3.25,
+   "carb": 4.8,
+   "price": 3500,
+   "category": "dairy",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 500,
+   "tags": [
+    "milk",
+    "dairy",
+    "lactose"
+   ]
+  },
+  {
+   "id": "sua_it_beo",
+   "name_vi": "Sữa tươi ít béo",
+   "usda_fdc_id": 171267,
+   "usda_description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+   "kcal": 50.0,
+   "protein": 3.3,
+   "fat": 1.98,
+   "carb": 4.8,
+   "price": 3600,
+   "category": "dairy",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 500,
+   "tags": [
+    "milk",
+    "dairy",
+    "lactose"
+   ]
+  },
+  {
+   "id": "sua_dau_nanh",
+   "name_vi": "Sữa đậu nành không đường",
+   "usda_fdc_id": 175215,
+   "usda_description": "Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D",
+   "kcal": 33.0,
+   "protein": 2.86,
+   "fat": 1.61,
+   "carb": 1.74,
+   "price": 2000,
+   "category": "dairy",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 500,
+   "tags": [
+    "soy",
+    "soy_milk"
+   ]
+  },
+  {
+   "id": "sua_chua",
+   "name_vi": "Sữa chua không đường",
+   "usda_fdc_id": 171284,
+   "usda_description": "Yogurt, plain, whole milk",
+   "kcal": 61.0,
+   "protein": 3.47,
+   "fat": 3.25,
+   "carb": 4.66,
+   "price": 7000,
+   "category": "dairy",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "yogurt",
+    "dairy",
+    "lactose"
+   ]
+  },
+  {
+   "id": "sua_chua_hy_lap",
+   "name_vi": "Sữa chua Hy Lạp không béo",
+   "usda_fdc_id": 170894,
+   "usda_description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+   "kcal": 59.0,
+   "protein": 10.19,
+   "fat": 0.39,
+   "carb": 3.6,
+   "price": 15000,
+   "category": "dairy",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "yogurt",
+    "dairy",
+    "lactose"
+   ]
+  },
+  {
+   "id": "pho_mai",
+   "name_vi": "Phô mai cheddar",
+   "usda_fdc_id": 170899,
+   "usda_description": "Cheese, cheddar, sharp, sliced",
+   "kcal": 410.0,
+   "protein": 24.25,
+   "fat": 33.82,
+   "carb": 2.13,
+   "price": 30000,
+   "category": "dairy",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 80,
+   "tags": [
+    "cheese",
+    "dairy"
+   ]
+  },
+  {
+   "id": "dau_phong",
+   "name_vi": "Đậu phộng rang",
+   "usda_fdc_id": 173806,
+   "usda_description": "Peanuts, all types, dry-roasted, without salt",
+   "kcal": 587.0,
+   "protein": 24.35,
+   "fat": 49.66,
+   "carb": 21.26,
+   "price": 8000,
+   "category": "nut",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 80,
+   "tags": [
+    "peanut",
+    "legume"
+   ]
+  },
+  {
+   "id": "bo_dau_phong",
+   "name_vi": "Bơ đậu phộng",
+   "usda_fdc_id": 172470,
+   "usda_description": "Peanut butter, smooth style, without salt",
+   "kcal": 598.0,
+   "protein": 22.21,
+   "fat": 51.36,
+   "carb": 22.31,
+   "price": 15000,
+   "category": "nut",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 10,
+   "max_g": 50,
+   "tags": [
+    "peanut",
+    "legume"
+   ]
+  },
+  {
+   "id": "hanh_nhan",
+   "name_vi": "Hạnh nhân",
+   "usda_fdc_id": 170567,
+   "usda_description": "Nuts, almonds",
+   "kcal": 579.0,
+   "protein": 21.15,
+   "fat": 49.93,
+   "carb": 21.55,
+   "price": 30000,
+   "category": "nut",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 60,
+   "tags": [
+    "almond",
+    "tree_nut",
+    "nuts"
+   ]
+  },
+  {
+   "id": "hat_dieu",
+   "name_vi": "Hạt điều",
+   "usda_fdc_id": 170162,
+   "usda_description": "Nuts, cashew nuts, raw",
+   "kcal": 553.0,
+   "protein": 18.22,
+   "fat": 43.85,
+   "carb": 30.19,
+   "price": 30000,
+   "category": "nut",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 60,
+   "tags": [
+    "cashew",
+    "tree_nut",
+    "nuts"
+   ]
+  },
+  {
+   "id": "oc_cho",
+   "name_vi": "Óc chó",
+   "usda_fdc_id": 170187,
+   "usda_description": "Nuts, walnuts, english",
+   "kcal": 654.0,
+   "protein": 15.23,
+   "fat": 65.21,
+   "carb": 13.71,
+   "price": 35000,
+   "category": "nut",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 60,
+   "tags": [
+    "walnut",
+    "tree_nut",
+    "nuts"
+   ]
+  },
+  {
+   "id": "me_vung",
+   "name_vi": "Mè (vừng)",
+   "usda_fdc_id": 170150,
+   "usda_description": "Seeds, sesame seeds, whole, dried",
+   "kcal": 573.0,
+   "protein": 17.73,
+   "fat": 49.67,
+   "carb": 23.45,
+   "price": 10000,
+   "category": "nut",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 10,
+   "max_g": 30,
+   "tags": [
+    "sesame"
+   ]
+  },
+  {
+   "id": "rau_bina",
+   "name_vi": "Rau bina/cải bó xôi luộc",
+   "usda_fdc_id": 168463,
+   "usda_description": "Spinach, cooked, boiled, drained, without salt",
+   "kcal": 23.0,
+   "protein": 2.97,
+   "fat": 0.26,
+   "carb": 3.75,
+   "price": 4000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "spinach",
+    "vegetable",
+    "leafy"
+   ]
+  },
+  {
+   "id": "bong_cai_xanh",
+   "name_vi": "Bông cải xanh luộc",
+   "usda_fdc_id": 169967,
+   "usda_description": "Broccoli, cooked, boiled, drained, without salt",
+   "kcal": 35.0,
+   "protein": 2.38,
+   "fat": 0.41,
+   "carb": 7.18,
+   "price": 5000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "broccoli",
+    "vegetable",
+    "cruciferous"
+   ]
+  },
+  {
+   "id": "bap_cai",
+   "name_vi": "Bắp cải luộc",
+   "usda_fdc_id": 169976,
+   "usda_description": "Cabbage, cooked, boiled, drained, without salt",
+   "kcal": 23.0,
+   "protein": 1.27,
+   "fat": 0.06,
+   "carb": 5.51,
+   "price": 2000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "cabbage",
+    "vegetable",
+    "cruciferous"
+   ]
+  },
+  {
+   "id": "cai_thia",
+   "name_vi": "Cải thìa luộc",
+   "usda_fdc_id": 170391,
+   "usda_description": "Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt",
+   "kcal": 12.0,
+   "protein": 1.56,
+   "fat": 0.16,
+   "carb": 1.78,
+   "price": 3000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "bok_choy",
+    "vegetable",
+    "leafy",
+    "cruciferous"
+   ]
+  },
+  {
+   "id": "cai_xanh",
+   "name_vi": "Cải xanh luộc",
+   "usda_fdc_id": 169257,
+   "usda_description": "Mustard greens, cooked, boiled, drained, without salt",
+   "kcal": 26.0,
+   "protein": 2.56,
+   "fat": 0.47,
+   "carb": 4.51,
+   "price": 2500,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "mustard_greens",
+    "vegetable",
+    "leafy",
+    "cruciferous"
+   ]
+  },
+  {
+   "id": "ca_rot",
+   "name_vi": "Cà rốt luộc",
+   "usda_fdc_id": 170394,
+   "usda_description": "Carrots, cooked, boiled, drained, without salt",
+   "kcal": 35.0,
+   "protein": 0.76,
+   "fat": 0.18,
+   "carb": 8.22,
+   "price": 2500,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "carrot",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "ca_chua",
+   "name_vi": "Cà chua",
+   "usda_fdc_id": 170457,
+   "usda_description": "Tomatoes, red, ripe, raw, year round average",
+   "kcal": 18.0,
+   "protein": 0.88,
+   "fat": 0.2,
+   "carb": 3.89,
+   "price": 3000,
+   "category": "veg",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "tomato",
+    "vegetable",
+    "nightshade"
+   ]
+  },
+  {
+   "id": "dua_leo",
+   "name_vi": "Dưa leo",
+   "usda_fdc_id": 168409,
+   "usda_description": "Cucumber, with peel, raw",
+   "kcal": 15.0,
+   "protein": 0.65,
+   "fat": 0.11,
+   "carb": 3.63,
+   "price": 2500,
+   "category": "veg",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "min_g": 50,
+   "max_g": 250,
+   "tags": [
+    "cucumber",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "xa_lach",
+   "name_vi": "Xà lách",
+   "usda_fdc_id": 169249,
+   "usda_description": "Lettuce, green leaf, raw",
+   "kcal": 15.0,
+   "protein": 1.36,
+   "fat": 0.15,
+   "carb": 2.87,
+   "price": 4000,
+   "category": "veg",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 40,
+   "max_g": 200,
+   "tags": [
+    "lettuce",
+    "vegetable",
+    "leafy"
+   ]
+  },
+  {
+   "id": "dau_que",
+   "name_vi": "Đậu que luộc",
+   "usda_fdc_id": 169141,
+   "usda_description": "Beans, snap, green, cooked, boiled, drained, without salt",
+   "kcal": 35.0,
+   "protein": 1.89,
+   "fat": 0.28,
+   "carb": 7.88,
+   "price": 3500,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "green_bean",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "bi_do",
+   "name_vi": "Bí đỏ nấu",
+   "usda_fdc_id": 168449,
+   "usda_description": "Pumpkin, cooked, boiled, drained, without salt",
+   "kcal": 20.0,
+   "protein": 0.72,
+   "fat": 0.07,
+   "carb": 4.9,
+   "price": 2000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "pumpkin",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "nam",
+   "name_vi": "Nấm mỡ nấu",
+   "usda_fdc_id": 169252,
+   "usda_description": "Mushrooms, white, cooked, boiled, drained, without salt",
+   "kcal": 28.0,
+   "protein": 2.17,
+   "fat": 0.47,
+   "carb": 5.29,
+   "price": 9000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 200,
+   "tags": [
+    "mushroom",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "ca_tim",
+   "name_vi": "Cà tím nấu",
+   "usda_fdc_id": 169229,
+   "usda_description": "Eggplant, cooked, boiled, drained, without salt",
+   "kcal": 35.0,
+   "protein": 0.83,
+   "fat": 0.23,
+   "carb": 8.73,
+   "price": 3000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "eggplant",
+    "vegetable",
+    "nightshade"
+   ]
+  },
+  {
+   "id": "dau_bap",
+   "name_vi": "Đậu bắp luộc",
+   "usda_fdc_id": 169261,
+   "usda_description": "Okra, cooked, boiled, drained, without salt",
+   "kcal": 22.0,
+   "protein": 1.87,
+   "fat": 0.21,
+   "carb": 4.51,
+   "price": 3500,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 250,
+   "tags": [
+    "okra",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "sup_lo",
+   "name_vi": "Súp lơ trắng luộc",
+   "usda_fdc_id": 170397,
+   "usda_description": "Cauliflower, cooked, boiled, drained, without salt",
+   "kcal": 23.0,
+   "protein": 1.84,
+   "fat": 0.45,
+   "carb": 4.11,
+   "price": 4500,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "cauliflower",
+    "vegetable",
+    "cruciferous"
+   ]
+  },
+  {
+   "id": "gia_do",
+   "name_vi": "Giá đỗ",
+   "usda_fdc_id": 169957,
+   "usda_description": "Mung beans, mature seeds, sprouted, raw",
+   "kcal": 30.0,
+   "protein": 3.04,
+   "fat": 0.18,
+   "carb": 5.94,
+   "price": 2000,
+   "category": "veg",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 50,
+   "max_g": 200,
+   "tags": [
+    "bean_sprout",
+    "mung_bean",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "bau",
+   "name_vi": "Bầu luộc",
+   "usda_fdc_id": 169233,
+   "usda_description": "Gourd, white-flowered (calabash), cooked, boiled, drained, without salt",
+   "kcal": 15.0,
+   "protein": 0.6,
+   "fat": 0.02,
+   "carb": 3.69,
+   "price": 2000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 80,
+   "max_g": 300,
+   "tags": [
+    "gourd",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "kho_qua",
+   "name_vi": "Khổ qua (mướp đắng)",
+   "usda_fdc_id": 168394,
+   "usda_description": "Balsam-pear (bitter gourd), pods, cooked, boiled, drained, without salt",
+   "kcal": 19.0,
+   "protein": 0.84,
+   "fat": 0.18,
+   "carb": 4.32,
+   "price": 3000,
+   "category": "veg",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 60,
+   "max_g": 250,
+   "tags": [
+    "bitter_melon",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "chuoi",
+   "name_vi": "Chuối",
+   "usda_fdc_id": 173944,
+   "usda_description": "Bananas, raw",
+   "kcal": 89.0,
+   "protein": 1.09,
+   "fat": 0.33,
+   "carb": 22.84,
+   "price": 2500,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 80,
+   "max_g": 250,
+   "tags": [
+    "banana",
+    "fruit"
+   ]
+  },
+  {
+   "id": "tao",
+   "name_vi": "Táo",
+   "usda_fdc_id": 171689,
+   "usda_description": "Apples, raw, without skin",
+   "kcal": 48.0,
+   "protein": 0.27,
+   "fat": 0.13,
+   "carb": 12.76,
+   "price": 7000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "apple",
+    "fruit"
+   ]
+  },
+  {
+   "id": "cam",
+   "name_vi": "Cam",
+   "usda_fdc_id": 169097,
+   "usda_description": "Oranges, raw, all commercial varieties",
+   "kcal": 47.0,
+   "protein": 0.94,
+   "fat": 0.12,
+   "carb": 11.75,
+   "price": 4000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "orange",
+    "citrus",
+    "fruit"
+   ]
+  },
+  {
+   "id": "xoai",
+   "name_vi": "Xoài",
+   "usda_fdc_id": 169910,
+   "usda_description": "Mangos, raw",
+   "kcal": 60.0,
+   "protein": 0.82,
+   "fat": 0.38,
+   "carb": 14.98,
+   "price": 4000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "mango",
+    "fruit"
+   ]
+  },
+  {
+   "id": "du_du",
+   "name_vi": "Đu đủ",
+   "usda_fdc_id": 169926,
+   "usda_description": "Papayas, raw",
+   "kcal": 43.0,
+   "protein": 0.47,
+   "fat": 0.26,
+   "carb": 10.82,
+   "price": 2500,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 350,
+   "tags": [
+    "papaya",
+    "fruit"
+   ]
+  },
+  {
+   "id": "dua_hau",
+   "name_vi": "Dưa hấu",
+   "usda_fdc_id": 167765,
+   "usda_description": "Watermelon, raw",
+   "kcal": 30.0,
+   "protein": 0.61,
+   "fat": 0.15,
+   "carb": 7.55,
+   "price": 1500,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 150,
+   "max_g": 400,
+   "tags": [
+    "watermelon",
+    "fruit"
+   ]
+  },
+  {
+   "id": "thom",
+   "name_vi": "Thơm (dứa)",
+   "usda_fdc_id": 169124,
+   "usda_description": "Pineapple, raw, all varieties",
+   "kcal": 50.0,
+   "protein": 0.54,
+   "fat": 0.12,
+   "carb": 13.12,
+   "price": 2000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "pineapple",
+    "fruit"
+   ]
+  },
+  {
+   "id": "oi",
+   "name_vi": "Ổi",
+   "usda_fdc_id": 173044,
+   "usda_description": "Guavas, common, raw",
+   "kcal": 68.0,
+   "protein": 2.55,
+   "fat": 0.95,
+   "carb": 14.32,
+   "price": 2500,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "guava",
+    "fruit"
+   ]
+  },
+  {
+   "id": "nho",
+   "name_vi": "Nho",
+   "usda_fdc_id": 174683,
+   "usda_description": "Grapes, red or green (European type, such as Thompson seedless), raw",
+   "kcal": 69.0,
+   "protein": 0.72,
+   "fat": 0.16,
+   "carb": 18.1,
+   "price": 12000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 80,
+   "max_g": 250,
+   "tags": [
+    "grape",
+    "fruit"
+   ]
+  },
+  {
+   "id": "bo",
+   "name_vi": "Bơ (trái)",
+   "usda_fdc_id": 171705,
+   "usda_description": "Avocados, raw, all commercial varieties",
+   "kcal": 160.0,
+   "protein": 2.0,
+   "fat": 14.66,
+   "carb": 8.53,
+   "price": 6000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 60,
+   "max_g": 200,
+   "tags": [
+    "avocado",
+    "fruit"
+   ]
+  },
+  {
+   "id": "dua_luoi",
+   "name_vi": "Dưa lưới",
+   "usda_fdc_id": 169092,
+   "usda_description": "Melons, cantaloupe, raw",
+   "kcal": 34.0,
+   "protein": 0.84,
+   "fat": 0.19,
+   "carb": 8.16,
+   "price": 4000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 350,
+   "tags": [
+    "cantaloupe",
+    "melon",
+    "fruit"
+   ]
+  },
+  {
+   "id": "le",
+   "name_vi": "Lê",
+   "usda_fdc_id": 169118,
+   "usda_description": "Pears, raw",
+   "kcal": 57.0,
+   "protein": 0.36,
+   "fat": 0.14,
+   "carb": 15.23,
+   "price": 6000,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 100,
+   "max_g": 300,
+   "tags": [
+    "pear",
+    "fruit"
+   ]
+  },
+  {
+   "id": "nuoc_dua",
+   "name_vi": "Nước dừa",
+   "usda_fdc_id": 170174,
+   "usda_description": "Nuts, coconut water (liquid from coconuts)",
+   "kcal": 19.0,
+   "protein": 0.72,
+   "fat": 0.2,
+   "carb": 3.71,
+   "price": 2500,
+   "category": "fruit",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 200,
+   "max_g": 500,
+   "tags": [
+    "coconut",
+    "drink"
+   ]
+  },
+  {
+   "id": "dau_an",
+   "name_vi": "Dầu ăn (đậu nành)",
+   "usda_fdc_id": 171411,
+   "usda_description": "Oil, soybean, salad or cooking",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carb": 0.0,
+   "price": 5000,
+   "category": "fat",
+   "slots": [
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 5,
+   "max_g": 30,
+   "tags": [
+    "oil",
+    "soy_oil"
+   ]
+  },
+  {
+   "id": "dau_o_liu",
+   "name_vi": "Dầu ô liu",
+   "usda_fdc_id": 171413,
+   "usda_description": "Oil, olive, salad or cooking",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carb": 0.0,
+   "price": 25000,
+   "category": "fat",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 5,
+   "max_g": 30,
+   "tags": [
+    "oil",
+    "olive_oil"
+   ]
+  },
+  {
+   "id": "bo_lat",
+   "name_vi": "Bơ lạt (động vật)",
+   "usda_fdc_id": 173410,
+   "usda_description": "Butter, salted",
+   "kcal": 717.0,
+   "protein": 0.85,
+   "fat": 81.11,
+   "carb": 0.06,
+   "price": 25000,
+   "category": "fat",
+   "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "min_g": 5,
+   "max_g": 25,
+   "tags": [
+    "butter",
+    "dairy"
+   ]
+  },
+  {
+   "id": "mat_ong",
+   "name_vi": "Mật ong",
+   "usda_fdc_id": 169640,
+   "usda_description": "Honey",
+   "kcal": 304.0,
+   "protein": 0.3,
+   "fat": 0.0,
+   "carb": 82.4,
+   "price": 20000,
+   "category": "snack",
+   "slots": [
+    "breakfast",
+    "snack"
+   ],
+   "min_g": 10,
+   "max_g": 40,
+   "tags": [
+    "honey",
+    "sweet"
+   ]
+  },
+  {
+   "id": "socola_den",
+   "name_vi": "Sô cô la đen",
+   "usda_fdc_id": 170273,
+   "usda_description": "Chocolate, dark, 70-85% cacao solids",
+   "kcal": 598.0,
+   "protein": 7.79,
+   "fat": 42.63,
+   "carb": 45.9,
+   "price": 40000,
+   "category": "snack",
+   "slots": [
+    "snack"
+   ],
+   "min_g": 10,
+   "max_g": 50,
+   "tags": [
+    "chocolate",
+    "sweet"
+   ]
+  },
+  {
+   "id": "banh_quy_man",
+   "name_vi": "Bánh quy mặn",
+   "usda_fdc_id": 172746,
+   "usda_description": "Crackers, saltines (includes oyster, soda, soup)",
+   "kcal": 418.0,
+   "protein": 9.46,
+   "fat": 8.64,
+   "carb": 74.05,
+   "price": 10000,
+   "category": "snack",
+   "slots": [
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 60,
+   "tags": [
+    "cracker",
+    "wheat",
+    "gluten"
+   ]
+  },
+  {
+   "id": "banh_quy_yen_mach",
+   "name_vi": "Bánh quy yến mạch",
+   "usda_fdc_id": 172725,
+   "usda_description": "Cookies, oatmeal, commercially prepared, regular",
+   "kcal": 450.0,
+   "protein": 6.2,
+   "fat": 18.1,
+   "carb": 68.7,
+   "price": 12000,
+   "category": "snack",
+   "slots": [
+    "snack"
+   ],
+   "min_g": 20,
+   "max_g": 60,
+   "tags": [
+    "cookie",
+    "wheat",
+    "gluten",
+    "oat",
+    "sweet"
+   ]
+  },
+  {
+   "id": "kem_vani",
+   "name_vi": "Kem vani",
+   "usda_fdc_id": 167575,
+   "usda_description": "Ice creams, vanilla",
+   "kcal": 207.0,
+   "protein": 3.5,
+   "fat": 11.0,
+   "carb": 23.6,
+   "price": 12000,
+   "category": "snack",
+   "slots": [
+    "snack"
+   ],
+   "min_g": 50,
+   "max_g": 150,
+   "tags": [
+    "ice_cream",
+    "dairy",
+    "lactose",
+    "sweet"
+   ]
+  }
+ ],
+ "exclusion_aliases": {
+  "hải sản": [
+   "seafood"
+  ],
+  "hai san": [
+   "seafood"
+  ],
+  "đồ biển": [
+   "seafood"
+  ],
+  "cá": [
+   "fish"
+  ],
+  "ca": [
+   "fish"
+  ],
+  "tôm": [
+   "shrimp"
+  ],
+  "tom": [
+   "shrimp"
+  ],
+  "cua": [
+   "crab"
+  ],
+  "mực": [
+   "squid"
+  ],
+  "động vật có vỏ": [
+   "shellfish"
+  ],
+  "giáp xác": [
+   "crustacean"
+  ],
+  "tôm cua": [
+   "crustacean"
+  ],
+  "cá hồi": [
+   "salmon"
+  ],
+  "cá ngừ": [
+   "tuna"
+  ],
+  "cá thu": [
+   "mackerel"
+  ],
+  "đồ hộp": [
+   "canned"
+  ],
+  "đậu phộng": [
+   "peanut"
+  ],
+  "dau phong": [
+   "peanut"
+  ],
+  "lạc": [
+   "peanut"
+  ],
+  "đậu phụng": [
+   "peanut"
+  ],
+  "các loại hạt": [
+   "tree_nut",
+   "peanut"
+  ],
+  "hạt": [
+   "tree_nut",
+   "peanut"
+  ],
+  "nuts": [
+   "tree_nut",
+   "peanut"
+  ],
+  "hạt cây": [
+   "tree_nut"
+  ],
+  "tree nuts": [
+   "tree_nut"
+  ],
+  "hạnh nhân": [
+   "almond"
+  ],
+  "hạt điều": [
+   "cashew"
+  ],
+  "óc chó": [
+   "walnut"
+  ],
+  "mè": [
+   "sesame"
+  ],
+  "vừng": [
+   "sesame"
+  ],
+  "sữa": [
+   "dairy"
+  ],
+  "sua": [
+   "dairy"
+  ],
+  "sữa bò": [
+   "dairy"
+  ],
+  "bơ sữa": [
+   "dairy"
+  ],
+  "chế phẩm từ sữa": [
+   "dairy"
+  ],
+  "lactose": [
+   "lactose"
+  ],
+  "đường lactose": [
+   "lactose"
+  ],
+  "phô mai": [
+   "cheese"
+  ],
+  "sữa chua": [
+   "yogurt"
+  ],
+  "trứng": [
+   "egg"
+  ],
+  "trung": [
+   "egg"
+  ],
+  "eggs": [
+   "egg"
+  ],
+  "đậu nành": [
+   "soy"
+  ],
+  "dau nanh": [
+   "soy"
+  ],
+  "đậu tương": [
+   "soy"
+  ],
+  "soya": [
+   "soy"
+  ],
+  "đậu phụ": [
+   "tofu"
+  ],
+  "đậu hũ": [
+   "tofu"
+  ],
+  "tàu hũ": [
+   "tofu"
+  ],
+  "gluten": [
+   "gluten"
+  ],
+  "lúa mì": [
+   "wheat"
+  ],
+  "bột mì": [
+   "wheat"
+  ],
+  "bánh mì": [
+   "bread"
+  ],
+  "thịt": [
+   "meat"
+  ],
+  "thit": [
+   "meat"
+  ],
+  "thịt đỏ": [
+   "red_meat"
+  ],
+  "thịt lợn": [
+   "pork"
+  ],
+  "thịt heo": [
+   "pork"
+  ],
+  "heo": [
+   "pork"
+  ],
+  "lợn": [
+   "pork"
+  ],
+  "thịt bò": [
+   "beef"
+  ],
+  "bò": [
+   "beef"
+  ],
+  "thịt gà": [
+   "chicken"
+  ],
+  "gà": [
+   "chicken"
+  ],
+  "ga": [
+   "chicken"
+  ],
+  "vịt": [
+   "duck"
+  ],
+  "thịt vịt": [
+   "duck"
+  ],
+  "gia cầm": [
+   "poultry"
+  ],
+  "thịt chế biến sẵn": [
+   "processed_meat"
+  ],
+  "giò chả": [
+   "processed_meat"
+  ],
+  "giò lụa": [
+   "processed_meat"
+  ],
+  "nấm": [
+   "mushroom"
+  ],
+  "khổ qua": [
+   "bitter_melon"
+  ],
+  "mướp đắng": [
+   "bitter_melon"
+  ],
+  "cà tím": [
+   "eggplant"
+  ],
+  "đậu bắp": [
+   "okra"
+  ],
+  "cà chua": [
+   "tomato"
+  ],
+  "cà rốt": [
+   "carrot"
+  ],
+  "bắp cải": [
+   "cabbage"
+  ],
+  "rau cải": [
+   "cruciferous"
+  ],
+  "họ cải": [
+   "cruciferous"
+  ],
+  "bông cải": [
+   "broccoli",
+   "cauliflower"
+  ],
+  "súp lơ": [
+   "broccoli",
+   "cauliflower"
+  ],
+  "rau bina": [
+   "spinach"
+  ],
+  "cải bó xôi": [
+   "spinach"
+  ],
+  "giá": [
+   "bean_sprout"
+  ],
+  "giá đỗ": [
+   "bean_sprout"
+  ],
+  "dưa leo": [
+   "cucumber"
+  ],
+  "dưa chuột": [
+   "cucumber"
+  ],
+  "bí đỏ": [
+   "pumpkin"
+  ],
+  "bí ngô": [
+   "pumpkin"
+  ],
+  "chuối": [
+   "banana"
+  ],
+  "xoài": [
+   "mango"
+  ],
+  "dứa": [
+   "pineapple"
+  ],
+  "thơm": [
+   "pineapple"
+  ],
+  "khóm": [
+   "pineapple"
+  ],
+  "đu đủ": [
+   "papaya"
+  ],
+  "ổi": [
+   "guava"
+  ],
+  "nho": [
+   "grape"
+  ],
+  "táo": [
+   "apple"
+  ],
+  "cam": [
+   "orange"
+  ],
+  "trái bơ": [
+   "avocado"
+  ],
+  "quả bơ": [
+   "avocado"
+  ],
+  "dưa hấu": [
+   "watermelon"
+  ],
+  "dừa": [
+   "coconut"
+  ],
+  "họ cam quýt": [
+   "citrus"
+  ],
+  "trái cây": [
+   "fruit"
+  ],
+  "hoa quả": [
+   "fruit"
+  ],
+  "đồ ngọt": [
+   "sweet"
+  ],
+  "bánh kẹo": [
+   "sweet"
+  ],
+  "đường": [
+   "sweet"
+  ],
+  "sô cô la": [
+   "chocolate"
+  ],
+  "socola": [
+   "chocolate"
+  ],
+  "mật ong": [
+   "honey"
+  ],
+  "kem": [
+   "ice_cream"
+  ],
+  "cơm": [
+   "rice"
+  ],
+  "gạo": [
+   "rice"
+  ],
+  "xôi": [
+   "sticky_rice"
+  ],
+  "nếp": [
+   "sticky_rice"
+  ],
+  "bún": [
+   "bun_pho"
+  ],
+  "phở": [
+   "bun_pho"
+  ],
+  "mì": [
+   "noodle"
+  ],
+  "khoai": [
+   "tuber"
+  ],
+  "khoai lang": [
+   "sweet_potato"
+  ],
+  "khoai tây": [
+   "potato"
+  ],
+  "khoai môn": [
+   "taro"
+  ],
+  "ngô": [
+   "corn"
+  ],
+  "bắp": [
+   "corn"
+  ],
+  "yến mạch": [
+   "oat"
+  ],
+  "tinh bột": [
+   "grain",
+   "tuber"
+  ],
+  "đậu": [
+   "legume"
+  ],
+  "các loại đậu": [
+   "legume"
+  ],
+  "đậu xanh": [
+   "mung_bean"
+  ],
+  "dầu ô liu": [
+   "olive_oil"
+  ],
+  "bơ": [
+   "butter",
+   "avocado"
+  ],
+  "bơ lạt": [
+   "butter"
+  ],
+  "họ cà": [
+   "nightshade"
+  ]
+ },
+ "sha256": "b7a4ee855d2b7cabf30f1d16d5c6da39d67b388f249d9e1f431cd5321ec964f9"
+}

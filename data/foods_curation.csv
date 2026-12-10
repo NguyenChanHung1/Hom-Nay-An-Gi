@@ -1,0 +1,93 @@
+id,name_vi,fdc_id,price_vnd_100g,category,slots,min_g,max_g,tags
+com_trang,Cơm trắng,168878,800,carb,BLD,100,400,rice|grain
+com_gao_lut,Cơm gạo lứt,169704,1500,carb,BLD,100,400,rice|grain
+xoi,Xôi nếp,169711,1500,carb,BS,100,300,rice|grain|sticky_rice
+bun_pho,Bún/phở (sợi đã trụng),168914,1500,carb,BLD,100,400,rice|grain|noodle
+mi_trung,Mì trứng (đã luộc),169732,3000,carb,BLD,100,350,wheat|gluten|egg|noodle|grain
+nui_pasta,Nui/mì Ý (đã luộc),169737,2500,carb,LD,100,350,wheat|gluten|noodle|grain
+yen_mach,Yến mạch,173904,6000,carb,BS,30,100,oat|grain|gluten
+banh_mi,Bánh mì trắng,174924,5000,carb,BS,40,160,wheat|gluten|bread|grain
+banh_mi_nguyen_cam,Bánh mì nguyên cám,172688,8000,carb,BS,40,160,wheat|gluten|bread|grain
+khoai_lang,Khoai lang luộc,168484,2500,carb,BLDS,100,350,sweet_potato|tuber
+khoai_tay,Khoai tây luộc,170440,2500,carb,BLD,100,350,potato|tuber
+khoai_mon,Khoai môn luộc,168486,3500,carb,LDS,80,300,taro|tuber
+bap_ngo,Bắp ngô luộc,169999,3000,carb,BLDS,80,300,corn|grain
+uc_ga,Ức gà (áp chảo/luộc),171477,12000,protein,BLD,60,300,chicken|poultry|meat
+dui_ga,Đùi gà bỏ da,172388,10500,protein,LD,60,300,chicken|poultry|meat
+thit_vit,Thịt vịt bỏ da,172411,13000,protein,LD,60,250,duck|poultry|meat
+than_lon,Thịt thăn lợn,168233,17000,protein,BLD,60,280,pork|meat|red_meat
+nac_vai_lon,Thịt nạc vai lợn,167846,16000,protein,LD,60,280,pork|meat|red_meat
+thit_lon_xay,Thịt lợn xay,167903,16000,protein,BLD,50,250,pork|meat|red_meat
+suon_lon,Sườn lợn rim,167854,20000,protein,LD,60,250,pork|meat|red_meat
+thit_bo_xay,Thịt bò xay (90% nạc),171794,29000,protein,BLD,50,250,beef|meat|red_meat
+thit_bo_than,Thịt bò thăn/đùi nạc,170236,36000,protein,BLD,50,250,beef|meat|red_meat
+gio_lua,Giò lụa/thịt nguội,173864,20000,protein,BS,30,150,pork|meat|red_meat|processed_meat
+trung_luoc,Trứng luộc,173424,6400,protein,BLDS,50,200,egg
+trung_chien,Trứng chiên/ốp la,173423,7000,protein,BLD,50,200,egg
+ca_ro_phi,Cá rô phi/diêu hồng,175177,14000,protein,LD,60,300,fish|seafood
+ca_hoi,Cá hồi,175168,52000,protein,LD,60,220,fish|seafood|salmon
+ca_thu,Cá thu,175120,16000,protein,LD,60,250,fish|seafood|mackerel
+ca_basa,Cá basa/cá tra,175166,11000,protein,LD,60,300,fish|seafood|catfish
+ca_ngu_hop,Cá ngừ hộp (ngâm nước),171986,25000,protein,BLDS,40,200,fish|seafood|tuna|canned
+ca_moi_hop,Cá mòi hộp,175139,18000,protein,BLD,40,180,fish|seafood|sardine|canned
+tom,Tôm luộc/hấp,175180,33000,protein,LD,50,250,shrimp|shellfish|crustacean|seafood
+muc,Mực,174223,30000,protein,LD,60,250,squid|shellfish|mollusk|seafood
+cua,Thịt cua,174205,60000,protein,LD,50,200,crab|shellfish|crustacean|seafood
+dau_phu,Đậu phụ,172475,2500,protein,BLD,60,350,tofu|soy|legume
+dau_phu_non,Đậu phụ non,172449,3000,protein,BLDS,80,350,tofu|soy|legume
+dau_xanh,Đậu xanh nấu,174257,2000,legume,BLDS,60,300,mung_bean|legume
+dau_den,Đậu đen nấu,173735,2000,legume,BLDS,60,300,black_bean|legume
+dau_lang,Đậu lăng nấu,172421,4000,legume,LD,60,300,lentil|legume
+dau_nanh,Đậu nành luộc,174271,1500,legume,LDS,50,250,soy|legume
+dau_ga,Đậu gà nấu,173757,4000,legume,LDS,60,300,chickpea|legume
+sua_tuoi,Sữa tươi nguyên kem,171265,3500,dairy,BS,100,500,milk|dairy|lactose
+sua_it_beo,Sữa tươi ít béo,171267,3600,dairy,BS,100,500,milk|dairy|lactose
+sua_dau_nanh,Sữa đậu nành không đường,175215,2000,dairy,BS,100,500,soy|soy_milk
+sua_chua,Sữa chua không đường,171284,7000,dairy,BS,100,300,yogurt|dairy|lactose
+sua_chua_hy_lap,Sữa chua Hy Lạp không béo,170894,15000,dairy,BS,100,300,yogurt|dairy|lactose
+pho_mai,Phô mai cheddar,170899,30000,dairy,BS,20,80,cheese|dairy
+dau_phong,Đậu phộng rang,173806,8000,nut,BS,20,80,peanut|legume
+bo_dau_phong,Bơ đậu phộng,172470,15000,nut,BS,10,50,peanut|legume
+hanh_nhan,Hạnh nhân,170567,30000,nut,BS,20,60,almond|tree_nut|nuts
+hat_dieu,Hạt điều,170162,30000,nut,BS,20,60,cashew|tree_nut|nuts
+oc_cho,Óc chó,170187,35000,nut,BS,20,60,walnut|tree_nut|nuts
+me_vung,Mè (vừng),170150,10000,nut,BLDS,10,30,sesame
+rau_bina,Rau bina/cải bó xôi luộc,168463,4000,veg,LD,80,300,spinach|vegetable|leafy
+bong_cai_xanh,Bông cải xanh luộc,169967,5000,veg,LD,80,300,broccoli|vegetable|cruciferous
+bap_cai,Bắp cải luộc,169976,2000,veg,LD,80,300,cabbage|vegetable|cruciferous
+cai_thia,Cải thìa luộc,170391,3000,veg,LD,80,300,bok_choy|vegetable|leafy|cruciferous
+cai_xanh,Cải xanh luộc,169257,2500,veg,LD,80,300,mustard_greens|vegetable|leafy|cruciferous
+ca_rot,Cà rốt luộc,170394,2500,veg,LD,50,250,carrot|vegetable
+ca_chua,Cà chua,170457,3000,veg,BLD,50,250,tomato|vegetable|nightshade
+dua_leo,Dưa leo,168409,2500,veg,BLDS,50,250,cucumber|vegetable
+xa_lach,Xà lách,169249,4000,veg,BLD,40,200,lettuce|vegetable|leafy
+dau_que,Đậu que luộc,169141,3500,veg,LD,80,300,green_bean|vegetable
+bi_do,Bí đỏ nấu,168449,2000,veg,LD,80,300,pumpkin|vegetable
+nam,Nấm mỡ nấu,169252,9000,veg,LD,50,200,mushroom|vegetable
+ca_tim,Cà tím nấu,169229,3000,veg,LD,80,300,eggplant|vegetable|nightshade
+dau_bap,Đậu bắp luộc,169261,3500,veg,LD,60,250,okra|vegetable
+sup_lo,Súp lơ trắng luộc,170397,4500,veg,LD,80,300,cauliflower|vegetable|cruciferous
+gia_do,Giá đỗ,169957,2000,veg,BLD,50,200,bean_sprout|mung_bean|vegetable
+bau,Bầu luộc,169233,2000,veg,LD,80,300,gourd|vegetable
+kho_qua,Khổ qua (mướp đắng),168394,3000,veg,LD,60,250,bitter_melon|vegetable
+chuoi,Chuối,173944,2500,fruit,BS,80,250,banana|fruit
+tao,Táo,171689,7000,fruit,BS,100,300,apple|fruit
+cam,Cam,169097,4000,fruit,BS,100,300,orange|citrus|fruit
+xoai,Xoài,169910,4000,fruit,BS,100,300,mango|fruit
+du_du,Đu đủ,169926,2500,fruit,BS,100,350,papaya|fruit
+dua_hau,Dưa hấu,167765,1500,fruit,BS,150,400,watermelon|fruit
+thom,Thơm (dứa),169124,2000,fruit,BS,100,300,pineapple|fruit
+oi,Ổi,173044,2500,fruit,BS,100,300,guava|fruit
+nho,Nho,174683,12000,fruit,BS,80,250,grape|fruit
+bo,Bơ (trái),171705,6000,fruit,BS,60,200,avocado|fruit
+dua_luoi,Dưa lưới,169092,4000,fruit,BS,100,350,cantaloupe|melon|fruit
+le,Lê,169118,6000,fruit,BS,100,300,pear|fruit
+nuoc_dua,Nước dừa,170174,2500,fruit,BS,200,500,coconut|drink
+dau_an,Dầu ăn (đậu nành),171411,5000,fat,LD,5,30,oil|soy_oil
+dau_o_liu,Dầu ô liu,171413,25000,fat,BLD,5,30,oil|olive_oil
+bo_lat,Bơ lạt (động vật),173410,25000,fat,BLD,5,25,butter|dairy
+mat_ong,Mật ong,169640,20000,snack,BS,10,40,honey|sweet
+socola_den,Sô cô la đen,170273,40000,snack,S,10,50,chocolate|sweet
+banh_quy_man,Bánh quy mặn,172746,10000,snack,S,20,60,cracker|wheat|gluten
+banh_quy_yen_mach,Bánh quy yến mạch,172725,12000,snack,S,20,60,cookie|wheat|gluten|oat|sweet
+kem_vani,Kem vani,167575,12000,snack,S,50,150,ice_cream|dairy|lactose|sweet

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+runs/
+# raw USDA download (~45 MB): https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip
+data/usda/
+# per-case eval dumps are large and reproducible; summaries (results/*.json) are kept
+results/*.jsonl

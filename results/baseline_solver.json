@@ -1,0 +1,28 @@
+{
+ "n": 200,
+ "valid_json": 0.995,
+ "within_budget": 0.995,
+ "within_calories": 0.925,
+ "within_protein": 0.935,
+ "no_exclusion_hit": 0.995,
+ "all_constraints_ok": 0.905,
+ "all_constraints_ok_feasible": 0.9833,
+ "diverse": 0.995,
+ "mean_reward": 0.0637,
+ "stages": {
+  "ok": 181,
+  "hard": 18,
+  "safety": 0,
+  "schema": 1
+ },
+ "latency_p50_s": 0.275,
+ "latency_p95_s": 2.001,
+ "name": "baseline_solver",
+ "engine": "solver",
+ "model": "unsloth/Qwen2.5-Coder-3B-Instruct",
+ "lora": null,
+ "fewshot": 0,
+ "split": "test",
+ "batch_seconds": 95.6,
+ "mean_output_tokens": null
+}
