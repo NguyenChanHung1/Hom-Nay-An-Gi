@@ -1,0 +1,29 @@
+{
+ "n": 200,
+ "valid_json": 1.0,
+ "within_budget": 0.995,
+ "within_calories": 0.48,
+ "within_protein": 0.38,
+ "no_exclusion_hit": 0.94,
+ "all_constraints_ok": 0.18,
+ "all_constraints_ok_feasible": 0.1944,
+ "diverse": 1.0,
+ "mean_reward": -0.9335,
+ "stages": {
+  "ok": 36,
+  "hard": 152,
+  "safety": 12,
+  "schema": 0
+ },
+ "latency_p50_s": 4.528,
+ "latency_p95_s": 4.652,
+ "name": "grpo",
+ "engine": "vllm",
+ "model": "runs/sft/merged",
+ "lora": "runs/grpo/adapter",
+ "fewshot": 0,
+ "table": false,
+ "split": "test",
+ "batch_seconds": 10.8,
+ "mean_output_tokens": 156.8
+}

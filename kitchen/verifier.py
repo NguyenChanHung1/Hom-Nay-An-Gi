@@ -199,3 +199,21 @@ def build_plan(request, output):
                                                "within_protein", "diverse", "exclusion_hits",
                                                "unresolved_exclusions", "violations")},
     }
+
+
+def select_best(request, candidates):
+    """Pick one of several sampled menus (best-of-N at inference).
+
+    Priority: passes every check > within budget > no excluded food > valid JSON > reward.
+    Budget is ranked above the fine-grained reward because staying within budget is the
+    guarantee users rely on; reward alone would happily trade a small overspend for accuracy.
+    Returns (text, verification).
+    """
+    scored = []
+    for i, text in enumerate(candidates):
+        v = verify(request, text)
+        key = (v["stage"] == "ok", bool(v.get("within_budget")), v["stage"] not in ("safety", "schema"),
+               v["valid_json"], v["reward"], -i)
+        scored.append((key, text, v))
+    _, text, v = max(scored, key=lambda s: s[0])
+    return text, v

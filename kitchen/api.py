@@ -18,7 +18,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from . import db, prompts, solver
-from .verifier import build_plan, verify
+from .verifier import build_plan, select_best, verify
 
 MODEL_URL = os.environ.get("MODEL_URL", "")          # e.g. http://127.0.0.1:8080/v1/chat/completions
 MODEL_NAME = os.environ.get("MODEL_NAME", "hom-nay-an-gi")
@@ -49,8 +49,8 @@ def call_model(request, n=1, temperature=0.0, timeout=8):
 def best_model_menu(request):
     n = MODEL_CANDIDATES
     cands = call_model(request, n=n, temperature=0.0 if n == 1 else 0.7)
-    scored = sorted(((verify(request, c)["reward"], c) for c in cands), reverse=True)
-    return scored[0]
+    text, v = select_best(request, cands)
+    return v["reward"], text
 
 
 @app.get("/health")

@@ -128,3 +128,13 @@ def test_repeat_penalty_is_capped_and_keeps_ladder_order():
     m["snack"] = [{"id": i["id"], "g": i["g"]} for i in GOOD["lunch"]]
     v = verify({**REQ, "max_budget": 20000, "target_calories": 5000}, json.dumps(m))
     assert v["stage"] == "hard" and -2.0 < v["reward"] <= -1.0 - 0.5 - 0.45 + 1e-9
+
+
+def test_select_best_prefers_budget_over_reward():
+    from kitchen.verifier import select_best
+    req = {**REQ, "target_calories": 2500}            # GOOD misses calories by 20% -> hard
+    rich = json.loads(json.dumps(GOOD))
+    rich["dinner"][1] = {"id": "ca_hoi", "g": 220}    # closer on calories but far over budget
+    tight = {**req, "max_budget": 90000}
+    text, v = select_best(tight, [json.dumps(rich), json.dumps(GOOD), "not json"])
+    assert v["within_budget"] and text == json.dumps(GOOD)

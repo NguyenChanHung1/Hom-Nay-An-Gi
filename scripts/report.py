@@ -3,9 +3,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ["baseline_zeroshot", "baseline_fewshot", "sft", "grpo_v1", "grpo", "final_awq", "baseline_solver"]
+ORDER = ["baseline_zeroshot", "baseline_fewshot", "sft", "grpo_v1", "grpo", "grpo_long", "baseline_solver"]
 LABEL = {"baseline_zeroshot": "Mô hình gốc, zero-shot", "baseline_fewshot": "Mô hình gốc, few-shot (3 ví dụ)",
-         "sft": "SFT (QLoRA)", "grpo_v1": "SFT + GRPO v1 (trước khi sửa reward)", "grpo": "SFT + GRPO v2", "final_awq": "SFT + GRPO, AWQ 4-bit",
+         "sft": "SFT (QLoRA)", "grpo_v1": "SFT + GRPO v1 (trước khi sửa reward)", "grpo": "SFT + GRPO v2 (300 bước)", "grpo_long": "SFT + GRPO v2 (800 bước)", "final_awq": "SFT + GRPO, AWQ 4-bit",
          "baseline_solver": "Bộ giải MILP (trần)"}
 COLS = [("valid_json", "JSON hợp lệ"), ("within_budget", "Trong ngân sách"), ("within_calories", "Calo ±10%"),
         ("within_protein", "Protein ±10%"), ("no_exclusion_hit", "Không món loại trừ"),
@@ -42,11 +42,16 @@ for name, r in rows:
         else:
             cells.append(f"{v:.1%}")
     lines.append(f"| {LABEL[name]} | " + " | ".join(cells) + " |")
-lat = ROOT / "results/latency.json"
-if lat.exists():
-    l = json.loads(lat.read_text())
-    lines += ["", f"Độ trễ đầu-cuối qua vLLM server, từng yêu cầu một, n={l['n']}: p50 {l['p50_s']}s, p95 {l['p95_s']}s, "
-              f"{l['under_2s']:.0%} dưới 2 giây, {l['tokens_per_s']} token/s."]
+lat_rows = [(f, json.loads((ROOT / "results" / f"{f}.json").read_text()))
+            for f in ("latency", "latency_best4", "latency_best8") if (ROOT / "results" / f"{f}.json").exists()]
+if lat_rows:
+    lines += ["", "Bản cuối (AWQ 4-bit, vLLM, từng yêu cầu một, cả 200 ca test kể cả 20 ca khó):", "",
+              "| Cách sinh | Đạt mọi ràng buộc | Trong ngân sách | p50 (s) | p95 (s) | Tối đa (s) | Dưới 2 s |",
+              "|---|---|---|---|---|---|---|"]
+    for f, l in lat_rows:
+        how = "greedy, 1 phương án" if l.get("candidates", 1) == 1 else f"best-of-{l['candidates']} (Verifier chọn)"
+        lines.append(f"| {how} | {l['all_constraints_ok']:.1%} | {l['within_budget']:.1%} | {l['p50_s']} | "
+                     f"{l['p95_s']} | {l['max_s']} | {l['under_2s']:.0%} |")
 out = "\n".join(lines) + "\n"
 (ROOT / "results/REPORT.md").write_text(out, encoding="utf-8")
 print(out)
