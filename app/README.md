@@ -9,7 +9,7 @@ Chạy backend trên máy tính, lắng nghe mọi địa chỉ để điện th
 
 ```bash
 cd /data/AI/hom-nay-an-gi
-uvicorn kitchen.api:app --host 0.0.0.0 --port 8000
+./scripts/serve_all.sh     # mô hình (vLLM) + API trên :8000; in ra địa chỉ LAN để nhập vào app
 ```
 
 Cài thư viện cho app:
@@ -32,7 +32,7 @@ flutter run
 
 1. Điện thoại và máy tính dùng chung một mạng Wi-Fi.
 2. Xem IP LAN của máy tính: `hostname -I` (ví dụ `192.168.1.10`). Mở cổng 8000 trên tường lửa nếu có.
-3. Bật gỡ lỗi USB, cắm điện thoại rồi chạy `flutter run`, hoặc cài file APK:
+3. Cài sẵn bản release `dist/hom-nay-an-gi.apk` (có trên Drive ở `hom-nay-an-gi/app/`): chép vào điện thoại rồi mở để cài, cho phép "cài ứng dụng không rõ nguồn" nếu được hỏi. Hoặc bật gỡ lỗi USB, cắm điện thoại rồi chạy `flutter run`, hoặc:
    ```bash
    flutter build apk --debug
    adb install build/app/outputs/flutter-apk/app-debug.apk

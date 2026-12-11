@@ -12,6 +12,7 @@ import json
 import os
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -22,7 +23,7 @@ from .verifier import build_plan, select_best, verify
 
 MODEL_URL = os.environ.get("MODEL_URL", "")          # e.g. http://127.0.0.1:8080/v1/chat/completions
 MODEL_NAME = os.environ.get("MODEL_NAME", "hom-nay-an-gi")
-MODEL_CANDIDATES = int(os.environ.get("MODEL_CANDIDATES", "1"))
+MODEL_CANDIDATES = int(os.environ.get("MODEL_CANDIDATES", "8"))
 
 app = FastAPI(title="Hôm Nay Ăn Gì?", version="1.0")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
@@ -66,11 +67,18 @@ def foods():
              "tags": f["tags"]} for f in db.foods()]
 
 
+_SOLVER_POOL = ThreadPoolExecutor(max_workers=4)
+
+
 @app.post("/plan")
 def plan(body: PlanRequest):
     request = body.model_dump(include={"target_calories", "target_protein", "max_budget", "exclusions"})
     t0 = time.perf_counter()
     output, engine, note = None, None, None
+    seed = body.seed if body.seed is not None else time.time_ns() % 1_000_000
+    # auto: start the fallback solver now, in parallel with the model call (which only waits on the
+    # network), so a rejected model menu costs max(model, solver) instead of model + solver.
+    fallback = _SOLVER_POOL.submit(solver.plan, request, seed) if body.engine == "auto" and MODEL_URL else None
     if body.engine in ("auto", "model"):
         if not MODEL_URL:
             if body.engine == "model":
@@ -81,14 +89,13 @@ def plan(body: PlanRequest):
                 if body.engine == "model" or r > -1.0:   # auto: only accept menus passing every check
                     output, engine = cand, "model"
                 else:
-                    note = "Mô hình không tạo được thực đơn hợp lệ, đã dùng bộ giải dự phòng."
+                    note = "Thực đơn này do bộ giải tối ưu lập, vì các phương án của mô hình AI chưa đạt đủ mọi ràng buộc."
             except Exception as e:  # model server down / timeout
                 if body.engine == "model":
                     raise HTTPException(503, f"Không gọi được mô hình: {e}")
                 note = "Không gọi được mô hình, đã dùng bộ giải dự phòng."
     if output is None:
-        seed = body.seed if body.seed is not None else time.time_ns() % 1_000_000
-        menu = solver.plan(request, seed=seed)
+        menu = fallback.result() if fallback is not None else solver.plan(request, seed=seed)
         if menu is None:
             raise HTTPException(422, "Không tìm được thực đơn thỏa mãn yêu cầu này. "
                                      "Hãy thử tăng ngân sách, giảm protein hoặc bớt món loại trừ.")

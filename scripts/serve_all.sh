@@ -18,7 +18,7 @@ echo $! > "$PIDS"
 for _ in $(seq 1 90); do curl -sf localhost:8080/health >/dev/null && break; sleep 5; done
 curl -sf localhost:8080/health >/dev/null || { echo "vLLM did not come up, see logs/vllm_server.log"; exit 1; }
 
-MODEL_URL=http://127.0.0.1:8080/v1/chat/completions MODEL_CANDIDATES=${MODEL_CANDIDATES:-1} \
+MODEL_URL=http://127.0.0.1:8080/v1/chat/completions MODEL_CANDIDATES=${MODEL_CANDIDATES:-8} \
   setsid nohup .venv/bin/uvicorn kitchen.api:app --host 0.0.0.0 --port 8000 > logs/api.log 2>&1 < /dev/null &
 echo $! >> "$PIDS"
 for _ in $(seq 1 30); do curl -sf localhost:8000/health >/dev/null && break; sleep 1; done

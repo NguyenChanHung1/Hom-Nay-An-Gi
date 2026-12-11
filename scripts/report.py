@@ -42,15 +42,17 @@ for name, r in rows:
         else:
             cells.append(f"{v:.1%}")
     lines.append(f"| {LABEL[name]} | " + " | ".join(cells) + " |")
-lat_rows = [(f, json.loads((ROOT / "results" / f"{f}.json").read_text()))
-            for f in ("latency", "latency_best4", "latency_best8") if (ROOT / "results" / f"{f}.json").exists()]
+LAT = [("GRPO v2 800 bước (bản cuối)", "latency_long"), ("GRPO v2 300 bước", "latency")]
+lat_rows = [(model, json.loads((ROOT / "results" / f"{f}.json").read_text()))
+            for model, base in LAT for f in (base, f"{base}_best4", f"{base}_best8")
+            if (ROOT / "results" / f"{f}.json").exists()]
 if lat_rows:
-    lines += ["", "Bản cuối (AWQ 4-bit, vLLM, từng yêu cầu một, cả 200 ca test kể cả 20 ca khó):", "",
-              "| Cách sinh | Đạt mọi ràng buộc | Trong ngân sách | p50 (s) | p95 (s) | Tối đa (s) | Dưới 2 s |",
-              "|---|---|---|---|---|---|---|"]
-    for f, l in lat_rows:
+    lines += ["", "AWQ 4-bit trên vLLM, gửi từng yêu cầu một, cả 200 ca test kể cả 20 ca khó:", "",
+              "| Mô hình | Cách sinh | Đạt mọi ràng buộc | Trong ngân sách | p50 (s) | p95 (s) | Tối đa (s) | Dưới 2 s |",
+              "|---|---|---|---|---|---|---|---|"]
+    for model, l in lat_rows:
         how = "greedy, 1 phương án" if l.get("candidates", 1) == 1 else f"best-of-{l['candidates']} (Verifier chọn)"
-        lines.append(f"| {how} | {l['all_constraints_ok']:.1%} | {l['within_budget']:.1%} | {l['p50_s']} | "
+        lines.append(f"| {model} | {how} | {l['all_constraints_ok']:.1%} | {l['within_budget']:.1%} | {l['p50_s']} | "
                      f"{l['p95_s']} | {l['max_s']} | {l['under_2s']:.0%} |")
 out = "\n".join(lines) + "\n"
 (ROOT / "results/REPORT.md").write_text(out, encoding="utf-8")

@@ -1,0 +1,12 @@
+{
+ "n": 200,
+ "p50_s": 1.684,
+ "p95_s": 1.756,
+ "max_s": 1.804,
+ "under_2s": 1.0,
+ "mean_tokens": 157.7,
+ "tokens_per_s": 93.6,
+ "all_constraints_ok": 0.68,
+ "within_budget": 0.98,
+ "candidates": 8
+}
