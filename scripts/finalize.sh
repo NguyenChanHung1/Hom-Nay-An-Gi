@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source scripts/env.sh
-BIG=${BIG:-/home/hung/hom-nay-an-gi-runs}
+BIG=${BIG:-$HOME/hom-nay-an-gi-runs}
 NAME=${1:-grpo}                      # adapter dir under runs/
 FINAL=${FINAL:-runs/final}           # output dir (bf16 symlink + awq)
 BENCH=${BENCH:-latency}              # results/<BENCH>.json; best-of-N runs get _best<N>

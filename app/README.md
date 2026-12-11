@@ -1,63 +1,60 @@
-# Hôm Nay Ăn Gì?
+# Hôm Nay Ăn Gì? — app
 
-Ứng dụng Flutter lên thực đơn cho cả ngày theo mục tiêu calo, protein và ngân sách (VND).
-Ứng dụng gọi backend trong `../kitchen/api.py` (`GET /health`, `POST /plan`).
+A Flutter app that plans a day of meals from a calorie target, a protein target and a budget in VND. It calls the backend in `../kitchen/api.py` (`GET /health`, `POST /plan`). The app's interface is in Vietnamese.
 
-## Chuẩn bị
+## Setup
 
-Chạy backend trên máy tính, lắng nghe mọi địa chỉ để điện thoại trong mạng LAN gọi được:
+Start the backend on the computer, listening on all addresses so that a phone on the same LAN can reach it. From the repository root:
 
 ```bash
-cd /data/AI/hom-nay-an-gi
-./scripts/serve_all.sh     # mô hình (vLLM) + API trên :8000; in ra địa chỉ LAN để nhập vào app
+./scripts/serve_all.sh     # model (vLLM) + API on :8000; prints the LAN address to enter in the app
 ```
 
-Cài thư viện cho app:
+Install the app's dependencies:
 
 ```bash
 cd app
 flutter pub get
 ```
 
-## Chạy trên máy ảo Android
+## Run on an Android emulator
 
 ```bash
-flutter emulators --launch <tên_máy_ảo>
+flutter emulators --launch <emulator_name>
 flutter run
 ```
 
-Địa chỉ máy chủ mặc định là `http://10.0.2.2:8000` (máy ảo dùng địa chỉ này để gọi về máy tính), không cần chỉnh gì thêm.
+The default server address is `http://10.0.2.2:8000`, which is how the emulator reaches the host computer. Nothing else needs to be set.
 
-## Chạy trên điện thoại thật qua mạng LAN
+## Run on a real phone over the LAN
 
-1. Điện thoại và máy tính dùng chung một mạng Wi-Fi.
-2. Xem IP LAN của máy tính: `hostname -I` (ví dụ `192.168.1.10`). Mở cổng 8000 trên tường lửa nếu có.
-3. Cài sẵn bản release `dist/hom-nay-an-gi.apk` (có trên Drive ở `hom-nay-an-gi/app/`): chép vào điện thoại rồi mở để cài, cho phép "cài ứng dụng không rõ nguồn" nếu được hỏi. Hoặc bật gỡ lỗi USB, cắm điện thoại rồi chạy `flutter run`, hoặc:
-   ```bash
-   flutter build apk --debug
-   adb install build/app/outputs/flutter-apk/app-debug.apk
-   ```
-4. Trong app, mở **Cài đặt** (biểu tượng bánh răng), nhập `http://192.168.1.10:8000`, bấm **Kiểm tra kết nối**, rồi **Lưu**.
+1. Connect the phone and the computer to the same Wi-Fi network.
+2. Find the computer's LAN address with `hostname -I` (for example `192.168.1.10`). Open port 8000 in the firewall if there is one.
+3. Install the app in one of these ways:
+   - Build the release APK with `flutter build apk --release`, copy `build/app/outputs/flutter-apk/app-release.apk` to the phone and open it. Allow "install unknown apps" if asked.
+   - Or enable USB debugging, plug the phone in and run `flutter run`.
+4. In the app, open **Cài đặt** (Settings, the gear icon), enter `http://192.168.1.10:8000`, tap **Kiểm tra kết nối** (Test connection), then **Lưu** (Save).
 
-## Chạy trên web
+## Run on the web
 
 ```bash
 flutter run -d chrome
 ```
 
-Địa chỉ máy chủ mặc định trên web là `http://localhost:8000`.
+The default server address on the web is `http://localhost:8000`.
 
-## Kiểm thử
+## Tests
 
 ```bash
 flutter analyze
 flutter test
+LIVE_API=http://localhost:8000 flutter test test/live_api_test.dart   # contract test against a running backend
 ```
 
-## Cấu trúc
+## Structure
 
-- `lib/models/plan.dart`: các lớp dữ liệu có `fromJson`
-- `lib/services/api_client.dart`: gọi API, hết giờ sau 15 giây, thông báo lỗi tiếng Việt
-- `lib/services/settings.dart`: lưu địa chỉ máy chủ và cách lên thực đơn bằng `shared_preferences`
-- `lib/screens/`: màn hình nhập, kết quả, cài đặt
-- `test/`: kiểm thử phân tích JSON (dùng phản hồi thật trong `test/fixtures/`) và kiểm thử form
+- `lib/models/plan.dart`: data classes with `fromJson`
+- `lib/services/api_client.dart`: API calls, a 15-second timeout, error messages in Vietnamese
+- `lib/services/settings.dart`: stores the server address and the planning engine with `shared_preferences`
+- `lib/screens/`: input, result and settings screens
+- `test/`: JSON parsing tests (using real responses in `test/fixtures/`), form tests, and the live API contract test

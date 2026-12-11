@@ -8,5 +8,6 @@ runs/
 data/usda/
 # per-case eval dumps are large and reproducible; summaries (results/*.json) are kept
 results/*.jsonl
-.venv-quant/
+.venv-quant
 dist/
+docs/

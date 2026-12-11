@@ -5,7 +5,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 DST=gdrive:hom-nay-an-gi/models
-BIG=/home/hung/hom-nay-an-gi-runs
+BIG=${BIG:-$HOME/hom-nay-an-gi-runs}
 stamp() { date '+%F %T'; }
 # name on Drive | local path | delete locally after a verified upload (1/0)
 ITEMS=(
